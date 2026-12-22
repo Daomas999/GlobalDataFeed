@@ -1,0 +1,132 @@
+
+name: Update Economic Calendar
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-calendar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: BLS-Kalender abrufen und aufbereiten
+        run: |
+          python - <<'PY'
+          import urllib.request
+          import json
+          import re
+          from datetime import datetime, timezone
+
+          URL = "https://www.bls.gov/schedule/news_release/bls.ics"
+
+          request = urllib.request.Request(
+              URL,
+              headers={
+                  "User-Agent": "Mozilla/5.0 GlobalDataFeed/1.0",
+                  "Accept": "text/calendar,*/*"
+              }
+          )
+
+          with urllib.request.urlopen(request, timeout=30) as response:
+              calendar_text = response.read().decode("utf-8")
+
+          # Zeilenumbrüche innerhalb langer ICS-Einträge auflösen.
+          lines = calendar_text.replace("\r\n", "\n").split("\n")
+          unfolded = []
+
+          for line in lines:
+              if line.startswith((" ", "\t")) and unfolded:
+                  unfolded[-1] += line[1:]
+              else:
+                  unfolded.append(line)
+
+          def unescape(value):
+              return (
+                  value.replace("\\n", " ")
+                       .replace("\\N", " ")
+                       .replace("\\,", ",")
+                       .replace("\\;", ";")
+                       .replace("\\\\", "\\")
+              )
+
+          events = []
+          current = None
+
+          for line in unfolded:
+              if line == "BEGIN:VEVENT":
+                  current = {}
+                  continue
+
+              if line == "END:VEVENT":
+                  if current and current.get("DTSTART") and current.get("SUMMARY"):
+                      start = current["DTSTART"]
+
+                      events.append({
+                          "dateTime": start["value"],
+                          "timeZone": start.get("tzid", ""),
+                          "allDay": start.get("allDay", False),
+                          "title": current["SUMMARY"],
+                          "description": current.get("DESCRIPTION", ""),
+                          "url": current.get("URL", ""),
+                          "uid": current.get("UID", "")
+                      })
+
+                  current = None
+                  continue
+
+              if current is None or ":" not in line:
+                  continue
+
+              key, value = line.split(":", 1)
+              name = key.split(";")[0].upper()
+
+              if name == "DTSTART":
+                  tzid = ""
+                  for part in key.split(";")[1:]:
+                      if part.upper().startswith("TZID="):
+                          tzid = part.split("=", 1)[1]
+
+                  current["DTSTART"] = {
+                      "value": value,
+                      "tzid": tzid,
+                      "allDay": bool(re.fullmatch(r"\d{8}", value))
+                  }
+
+              elif name in ("SUMMARY", "DESCRIPTION", "URL", "UID"):
+                  current[name] = unescape(value)
+
+          events.sort(key=lambda event: event["dateTime"])
+
+          result = {
+              "status": "success",
+              "source": "U.S. Bureau of Labor Statistics",
+              "sourceUrl": URL,
+              "updatedAt": datetime.now(timezone.utc).isoformat(),
+              "eventCount": len(events),
+              "events": events
+          }
+
+          with open("calendar.json", "w", encoding="utf-8") as file:
+              json.dump(result, file, ensure_ascii=False, indent=2)
+
+          print("Kalender erfolgreich erstellt.")
+          print("Gefundene Termine:", len(events))
+          PY
+
+      - name: Aktualisierte Daten speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add calendar.json
+          git diff --cached --quiet || (
+            git commit -m "Update economic calendar"
+            git push
+          )
