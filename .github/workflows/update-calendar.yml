@@ -130,3 +130,16 @@ jobs:
             git commit -m "Update economic calendar"
             git push
           )
+
+          
+      - name: Kalender an Cloudflare übertragen
+        env:
+          CLOUDFLARE_UPDATE_URL: ${{ secrets.CLOUDFLARE_UPDATE_URL }}
+          CLOUDFLARE_UPDATE_SECRET: ${{ secrets.CLOUDFLARE_UPDATE_SECRET }}
+        run: |
+          curl --fail-with-body --silent --show-error \
+            --request POST "$CLOUDFLARE_UPDATE_URL" \
+            --header "Content-Type: application/json" \
+            --header "X-Update-Secret: $CLOUDFLARE_UPDATE_SECRET" \
+            --data-binary @calendar.json
+
