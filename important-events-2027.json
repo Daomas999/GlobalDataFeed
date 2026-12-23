@@ -1,0 +1,490 @@
+
+{
+  "year": 2027,
+  "source": "U.S. Bureau of Labor Statistics",
+  "sourceUrl": "https://www.bls.gov/schedule/2027/",
+  "status": "scheduled",
+  "timeZone": "US-Eastern",
+  "events": [
+    {
+      "uid": "bls-jolts-20270105",
+      "dateTime": "20270105T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "JOLTS",
+      "title": "JOLTS - Job Openings and Labor Turnover Survey",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "uid": "bls-nfp-20270108",
+      "dateTime": "20270108T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "NFP",
+      "title": "Employment Situation - US Arbeitsmarktbericht",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/empSit.htm"
+    },
+    {
+      "uid": "bls-cpi-20270113",
+      "dateTime": "20270113T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "CPI",
+      "title": "Consumer Price Index - US Verbraucherpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "uid": "bls-ppi-20270114",
+      "dateTime": "20270114T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "PPI",
+      "title": "Producer Price Index - US Erzeugerpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    },
+    {
+      "uid": "bls-jolts-20270202",
+      "dateTime": "20270202T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "JOLTS",
+      "title": "JOLTS - Job Openings and Labor Turnover Survey",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "uid": "bls-nfp-20270205",
+      "dateTime": "20270205T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "NFP",
+      "title": "Employment Situation - US Arbeitsmarktbericht",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/empSit.htm"
+    },
+    {
+      "uid": "bls-cpi-20270211",
+      "dateTime": "20270211T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "CPI",
+      "title": "Consumer Price Index - US Verbraucherpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "uid": "bls-ppi-20270212",
+      "dateTime": "20270212T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "PPI",
+      "title": "Producer Price Index - US Erzeugerpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    },
+    {
+      "uid": "bls-nfp-20270305",
+      "dateTime": "20270305T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "NFP",
+      "title": "Employment Situation - US Arbeitsmarktbericht",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/empSit.htm"
+    },
+    {
+      "uid": "bls-jolts-20270309",
+      "dateTime": "20270309T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "JOLTS",
+      "title": "JOLTS - Job Openings and Labor Turnover Survey",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "uid": "bls-cpi-20270310",
+      "dateTime": "20270310T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "CPI",
+      "title": "Consumer Price Index - US Verbraucherpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "uid": "bls-ppi-20270312",
+      "dateTime": "20270312T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "PPI",
+      "title": "Producer Price Index - US Erzeugerpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    },
+    {
+      "uid": "bls-jolts-20270330",
+      "dateTime": "20270330T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "JOLTS",
+      "title": "JOLTS - Job Openings and Labor Turnover Survey",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "uid": "bls-nfp-20270402",
+      "dateTime": "20270402T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "NFP",
+      "title": "Employment Situation - US Arbeitsmarktbericht",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/empSit.htm"
+    },
+    {
+      "uid": "bls-cpi-20270413",
+      "dateTime": "20270413T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "CPI",
+      "title": "Consumer Price Index - US Verbraucherpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "uid": "bls-ppi-20270414",
+      "dateTime": "20270414T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "PPI",
+      "title": "Producer Price Index - US Erzeugerpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    },
+    {
+      "uid": "bls-jolts-20270504",
+      "dateTime": "20270504T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "JOLTS",
+      "title": "JOLTS - Job Openings and Labor Turnover Survey",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "uid": "bls-nfp-20270507",
+      "dateTime": "20270507T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "NFP",
+      "title": "Employment Situation - US Arbeitsmarktbericht",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/empSit.htm"
+    },
+    {
+      "uid": "bls-cpi-20270512",
+      "dateTime": "20270512T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "CPI",
+      "title": "Consumer Price Index - US Verbraucherpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "uid": "bls-ppi-20270513",
+      "dateTime": "20270513T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "PPI",
+      "title": "Producer Price Index - US Erzeugerpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    },
+    {
+      "uid": "bls-jolts-20270602",
+      "dateTime": "20270602T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "JOLTS",
+      "title": "JOLTS - Job Openings and Labor Turnover Survey",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "uid": "bls-nfp-20270604",
+      "dateTime": "20270604T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "NFP",
+      "title": "Employment Situation - US Arbeitsmarktbericht",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/empSit.htm"
+    },
+    {
+      "uid": "bls-cpi-20270610",
+      "dateTime": "20270610T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "CPI",
+      "title": "Consumer Price Index - US Verbraucherpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "uid": "bls-ppi-20270611",
+      "dateTime": "20270611T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "PPI",
+      "title": "Producer Price Index - US Erzeugerpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    },
+    {
+      "uid": "bls-jolts-20270629",
+      "dateTime": "20270629T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "JOLTS",
+      "title": "JOLTS - Job Openings and Labor Turnover Survey",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "uid": "bls-nfp-20270702",
+      "dateTime": "20270702T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "NFP",
+      "title": "Employment Situation - US Arbeitsmarktbericht",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/empSit.htm"
+    },
+    {
+      "uid": "bls-cpi-20270714",
+      "dateTime": "20270714T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "CPI",
+      "title": "Consumer Price Index - US Verbraucherpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "uid": "bls-ppi-20270715",
+      "dateTime": "20270715T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "PPI",
+      "title": "Producer Price Index - US Erzeugerpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    },
+    {
+      "uid": "bls-jolts-20270803",
+      "dateTime": "20270803T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "JOLTS",
+      "title": "JOLTS - Job Openings and Labor Turnover Survey",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "uid": "bls-nfp-20270806",
+      "dateTime": "20270806T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "NFP",
+      "title": "Employment Situation - US Arbeitsmarktbericht",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/empSit.htm"
+    },
+    {
+      "uid": "bls-ppi-20270810",
+      "dateTime": "20270810T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "PPI",
+      "title": "Producer Price Index - US Erzeugerpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    },
+    {
+      "uid": "bls-cpi-20270811",
+      "dateTime": "20270811T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "CPI",
+      "title": "Consumer Price Index - US Verbraucherpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "uid": "bls-jolts-20270831",
+      "dateTime": "20270831T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "JOLTS",
+      "title": "JOLTS - Job Openings and Labor Turnover Survey",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "uid": "bls-nfp-20270903",
+      "dateTime": "20270903T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "NFP",
+      "title": "Employment Situation - US Arbeitsmarktbericht",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/empSit.htm"
+    },
+    {
+      "uid": "bls-ppi-20270910",
+      "dateTime": "20270910T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "PPI",
+      "title": "Producer Price Index - US Erzeugerpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    },
+    {
+      "uid": "bls-cpi-20270914",
+      "dateTime": "20270914T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "CPI",
+      "title": "Consumer Price Index - US Verbraucherpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "uid": "bls-jolts-20271005",
+      "dateTime": "20271005T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "JOLTS",
+      "title": "JOLTS - Job Openings and Labor Turnover Survey",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "uid": "bls-nfp-20271008",
+      "dateTime": "20271008T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "NFP",
+      "title": "Employment Situation - US Arbeitsmarktbericht",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/empSit.htm"
+    },
+    {
+      "uid": "bls-cpi-20271014",
+      "dateTime": "20271014T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "CPI",
+      "title": "Consumer Price Index - US Verbraucherpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "uid": "bls-ppi-20271015",
+      "dateTime": "20271015T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "PPI",
+      "title": "Producer Price Index - US Erzeugerpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    },
+    {
+      "uid": "bls-jolts-20271102",
+      "dateTime": "20271102T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "JOLTS",
+      "title": "JOLTS - Job Openings and Labor Turnover Survey",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "uid": "bls-nfp-20271105",
+      "dateTime": "20271105T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "NFP",
+      "title": "Employment Situation - US Arbeitsmarktbericht",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/empSit.htm"
+    },
+    {
+      "uid": "bls-cpi-20271110",
+      "dateTime": "20271110T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "CPI",
+      "title": "Consumer Price Index - US Verbraucherpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "uid": "bls-ppi-20271112",
+      "dateTime": "20271112T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "PPI",
+      "title": "Producer Price Index - US Erzeugerpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    },
+    {
+      "uid": "bls-jolts-20271201",
+      "dateTime": "20271201T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "JOLTS",
+      "title": "JOLTS - Job Openings and Labor Turnover Survey",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "uid": "bls-nfp-20271203",
+      "dateTime": "20271203T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "NFP",
+      "title": "Employment Situation - US Arbeitsmarktbericht",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/empSit.htm"
+    },
+    {
+      "uid": "bls-cpi-20271210",
+      "dateTime": "20271210T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "CPI",
+      "title": "Consumer Price Index - US Verbraucherpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "uid": "bls-ppi-20271215",
+      "dateTime": "20271215T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "PPI",
+      "title": "Producer Price Index - US Erzeugerpreise",
+      "status": "scheduled",
+      "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+    }
+  ]
+}
