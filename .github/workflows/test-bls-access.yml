@@ -1,0 +1,25 @@
+name: Test BLS Access
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Test official BLS calendar
+        run: |
+          echo "Prüfe BLS-Terminseite..."
+
+          curl -L \
+            -A "Mozilla/5.0" \
+            -o bls-page.html \
+            -w "HTTP-Status: %{http_code}\n" \
+            https://www.bls.gov/schedule/2027/
+
+          echo "Dateigröße:"
+          wc -c bls-page.html
+
+          echo "Erste Zeilen:"
+          head -n 10 bls-page.html
