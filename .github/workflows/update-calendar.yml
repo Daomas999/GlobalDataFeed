@@ -24,7 +24,6 @@ jobs:
           import json
           import re
           from datetime import datetime, timezone
-          from html.parser import HTMLParser
           from zoneinfo import ZoneInfo
 
           URL = "https://www.bls.gov/schedule/news_release/bls.ics"
@@ -105,78 +104,7 @@ jobs:
               elif name in ("SUMMARY", "DESCRIPTION", "URL", "UID"):
                   current[name] = unescape(value)
 
-                    # Offiziellen BLS-Kalender 2027 abrufen
-          BLS_2027_URL = "https://www.bls.gov/schedule/2027/"
-
-          class CalendarTextParser(HTMLParser):
-              def __init__(self):
-                  super().__init__()
-                  self.parts = []
-
-              def handle_data(self, data):
-                  self.parts.append(data)
-
-          request_2027 = urllib.request.Request(
-              BLS_2027_URL,
-              headers={"User-Agent": "Mozilla/5.0 GlobalDataFeed/1.0"}
-          )
-
-          with urllib.request.urlopen(request_2027, timeout=30) as response:
-              html_2027 = response.read().decode("utf-8")
-
-          parser = CalendarTextParser()
-          parser.feed(html_2027)
-          page_text = " ".join(parser.parts)
-
-          pattern = (
-              r"\b(Monday|Tuesday|Wednesday|Thursday|Friday),\s+"
-              r"(January|February|March|April|May|June|July|August|"
-              r"September|October|November|December)\s+"
-              r"(\d{1,2}),\s+(2027)\s+"
-              r"(\d{1,2}:\d{2})\s+(AM|PM)\s+"
-              r"(.+?)"
-              r"(?=\s+(?:Monday|Tuesday|Wednesday|Thursday|Friday),\s+"
-              r"(?:January|February|March|April|May|June|July|August|"
-              r"September|October|November|December)\s+\d{1,2},\s+2027"
-              r"|\s+NOTE:|$)"
-          )
-
-          existing = {
-              (event["dateTime"], event["title"])
-              for event in events
-          }
-
-          added_2027 = 0
-
-          for match in re.finditer(pattern, page_text):
-              weekday, month, day, year, time, ampm, title = match.groups()
-
-              date_text = (
-                  f"{weekday}, {month} {day}, {year} {time} {ampm}"
-              )
-
-              event_time = datetime.strptime(
-                  date_text, "%A, %B %d, %Y %I:%M %p"
-              ).replace(tzinfo=ZoneInfo("America/New_York"))
-
-              date_time = event_time.strftime("%Y%m%dT%H%M%S")
-              title = title.strip()
-
-              if (date_time, title) not in existing:
-                  events.append({
-                      "dateTime": date_time,
-                      "timeZone": "America/New_York",
-                      "allDay": False,
-                      "title": title,
-                      "description": "",
-                      "url": BLS_2027_URL,
-                      "uid": f"bls-2027-{date_time}-{added_2027}"
-                  })
-
-                  existing.add((date_time, title))
-                  added_2027 += 1
-
-          print("BLS-Termine 2027 ergänzt:", added_2027)
+                   
 
                     # Vergangene Termine entfernen und alle Termine chronologisch sortieren
           eastern = ZoneInfo("America/New_York")
