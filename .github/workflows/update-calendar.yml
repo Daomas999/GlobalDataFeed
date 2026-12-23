@@ -22,6 +22,7 @@ jobs:
           python - <<'PY'
           import urllib.request
           import json
+          import glob
           import re
           from datetime import datetime, timezone
           from zoneinfo import ZoneInfo
@@ -104,9 +105,42 @@ jobs:
               elif name in ("SUMMARY", "DESCRIPTION", "URL", "UID"):
                   current[name] = unescape(value)
 
-                   
 
-                    # Vergangene Termine entfernen und alle Termine chronologisch sortieren
+          # Alle vorhandenen Jahresdateien mit wichtigen Terminen einlesen
+          for filename in sorted(glob.glob("important-events-*.json")):
+              with open(filename, "r", encoding="utf-8") as file:
+                  important_calendar = json.load(file)
+
+              for event in important_calendar.get("events", []):
+                  events.append({
+                      "dateTime": event["dateTime"],
+                      "timeZone": event.get("timeZone", "US-Eastern"),
+                      "allDay": event.get("allDay", False),
+                      "title": event["title"],
+                      "description": event.get("category", ""),
+                      "url": event.get("url", ""),
+                      "uid": event.get("uid", ""),
+                      "category": event.get("category", ""),
+                      "status": event.get("status", "scheduled")
+                  })
+
+          print("Zusätzliche Jahresdateien:", len(glob.glob("important-events-*.json")))
+
+          # Doppelte Termine anhand ihrer UID entfernen
+          unique_events = {}
+
+          for event in events:
+              uid = event.get("uid", "")
+              if uid:
+                  unique_events[uid] = event
+              else:
+                  unique_events[f"{event['dateTime']}_{event['title']}"] = event
+
+          events = list(unique_events.values())
+
+          print("Termine nach Dublettenprüfung:", len(events))
+          
+          # Vergangene Termine entfernen und alle Termine chronologisch sortieren
           eastern = ZoneInfo("America/New_York")
           now_eastern = datetime.now(eastern)
 
