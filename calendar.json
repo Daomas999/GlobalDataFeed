@@ -2,8 +2,8 @@
   "status": "success",
   "source": "U.S. Bureau of Labor Statistics",
   "sourceUrl": "https://www.bls.gov/schedule/news_release/bls.ics",
-  "updatedAt": "2026-12-23T17:31:47.577813+00:00",
-  "eventCount": 49,
+  "updatedAt": "2026-12-23T18:17:46.287767+00:00",
+  "eventCount": 57,
   "events": [
     {
       "dateTime": "20261230T100000",
@@ -56,6 +56,17 @@
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
       "uid": "bls-ppi-20270114",
       "category": "PPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270127T140000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "FED FOMC - Zinsentscheidung Januar",
+      "description": "FOMC",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "uid": "fed-fomc-20270127",
+      "category": "FOMC",
       "status": "scheduled"
     },
     {
@@ -147,6 +158,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270317T140000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "FED FOMC - Zinsentscheidung und Wirtschaftsprojektionen März",
+      "description": "FOMC",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "uid": "fed-fomc-20270317",
+      "category": "FOMC",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270330T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -188,6 +210,17 @@
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
       "uid": "bls-ppi-20270414",
       "category": "PPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270428T140000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "FED FOMC - Zinsentscheidung April",
+      "description": "FOMC",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "uid": "fed-fomc-20270428",
+      "category": "FOMC",
       "status": "scheduled"
     },
     {
@@ -257,6 +290,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270609T140000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "FED FOMC - Zinsentscheidung und Wirtschaftsprojektionen Juni",
+      "description": "FOMC",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "uid": "fed-fomc-20270609",
+      "category": "FOMC",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270610T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -320,6 +364,17 @@
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
       "uid": "bls-ppi-20270715",
       "category": "PPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270728T140000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "FED FOMC - Zinsentscheidung Juli",
+      "description": "FOMC",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "uid": "fed-fomc-20270728",
+      "category": "FOMC",
       "status": "scheduled"
     },
     {
@@ -411,6 +466,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270915T140000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "FED FOMC - Zinsentscheidung und Wirtschaftsprojektionen September",
+      "description": "FOMC",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "uid": "fed-fomc-20270915",
+      "category": "FOMC",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20271005T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -455,6 +521,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20271026",
+      "timeZone": "US-Eastern",
+      "allDay": true,
+      "title": "FED Monetary Policy Strategy Meeting (26.-27. Oktober, keine Zinsentscheidung)",
+      "description": "FED_STRATEGY",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "uid": "fed-strategy-20271026",
+      "category": "FED_STRATEGY",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20271102T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -496,6 +573,17 @@
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
       "uid": "bls-ppi-20271112",
       "category": "PPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271117T140000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "FED FOMC - Zinsentscheidung und Wirtschaftsprojektionen November",
+      "description": "FOMC",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "uid": "fed-fomc-20271117",
+      "category": "FOMC",
       "status": "scheduled"
     },
     {
