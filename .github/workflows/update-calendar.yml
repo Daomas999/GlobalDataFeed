@@ -106,7 +106,7 @@ jobs:
                   current[name] = unescape(value)
 
                     # Offiziellen BLS-Kalender 2027 abrufen
-          BLS_2027_URL = "https://www.bls.gov/schedule/2027/home.htm"
+          BLS_2027_URL = "https://www.bls.gov/schedule/2027/"
 
           class CalendarTextParser(HTMLParser):
               def __init__(self):
