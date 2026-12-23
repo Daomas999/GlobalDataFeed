@@ -485,6 +485,87 @@
       "title": "Producer Price Index - US Erzeugerpreise",
       "status": "scheduled",
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+      
+    },
+        {
+      "uid": "fed-fomc-20270127",
+      "dateTime": "20270127T140000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "FOMC",
+      "title": "FED FOMC - Zinsentscheidung Januar",
+      "status": "scheduled",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "uid": "fed-fomc-20270317",
+      "dateTime": "20270317T140000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "FOMC",
+      "title": "FED FOMC - Zinsentscheidung und Wirtschaftsprojektionen März",
+      "status": "scheduled",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "uid": "fed-fomc-20270428",
+      "dateTime": "20270428T140000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "FOMC",
+      "title": "FED FOMC - Zinsentscheidung April",
+      "status": "scheduled",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "uid": "fed-fomc-20270609",
+      "dateTime": "20270609T140000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "FOMC",
+      "title": "FED FOMC - Zinsentscheidung und Wirtschaftsprojektionen Juni",
+      "status": "scheduled",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "uid": "fed-fomc-20270728",
+      "dateTime": "20270728T140000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "FOMC",
+      "title": "FED FOMC - Zinsentscheidung Juli",
+      "status": "scheduled",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "uid": "fed-fomc-20270915",
+      "dateTime": "20270915T140000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "FOMC",
+      "title": "FED FOMC - Zinsentscheidung und Wirtschaftsprojektionen September",
+      "status": "scheduled",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "uid": "fed-strategy-20271026",
+      "dateTime": "20271026",
+      "timeZone": "US-Eastern",
+      "allDay": true,
+      "category": "FED_STRATEGY",
+      "title": "FED Monetary Policy Strategy Meeting (26.-27. Oktober, keine Zinsentscheidung)",
+      "status": "scheduled",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "uid": "fed-fomc-20271117",
+      "dateTime": "20271117T140000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "category": "FOMC",
+      "title": "FED FOMC - Zinsentscheidung und Wirtschaftsprojektionen November",
+      "status": "scheduled",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     }
   ]
 }
