@@ -1,0 +1,31 @@
+name: Test Economic Sources
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Test official economic data sources
+        run: |
+          echo "===== FED ====="
+          curl -L -s -o /dev/null -w "HTTP %{http_code}\n" \
+            https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+
+          echo "===== BEA ====="
+          curl -L -s -o /dev/null -w "HTTP %{http_code}\n" \
+            https://www.bea.gov/news/schedule
+
+          echo "===== CENSUS ====="
+          curl -L -s -o /dev/null -w "HTTP %{http_code}\n" \
+            https://www.census.gov/economic-indicators/
+
+          echo "===== ADP ====="
+          curl -L -s -o /dev/null -w "HTTP %{http_code}\n" \
+            https://adpemploymentreport.com/
+
+          echo "===== ISM ====="
+          curl -L -s -o /dev/null -w "HTTP %{http_code}\n" \
+            https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/
