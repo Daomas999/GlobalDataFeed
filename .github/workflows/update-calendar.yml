@@ -315,6 +315,10 @@ jobs:
           parser = ISMParser()
           parser.feed(ism_html)
 
+          print("ISM-Tabellenzeilen:", len(parser.rows))
+          for row in parser.rows:
+              print("ISM-ROW:", row)
+
           ism_events = []
 
           for row in parser.rows:
