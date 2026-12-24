@@ -282,6 +282,10 @@ jobs:
           with urllib.request.urlopen(request, timeout=30) as response:
               ism_html = response.read().decode("utf-8")
 
+          print("ISM HTML Länge:", len(ism_html))
+          print("ISM enthält 2027:", "2027" in ism_html)
+          print("ISM HTML Anfang:", ism_html[:500])
+
           class ISMParser(HTMLParser):
               def __init__(self):
                   super().__init__()
