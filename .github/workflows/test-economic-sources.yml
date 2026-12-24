@@ -19,8 +19,48 @@ jobs:
             -w "HTTP %{http_code}\n" \
             https://www.bea.gov/news/schedule/next-year
 
-          echo "===== BEA PCE und GDP ====="
-          grep -E -i "Personal Income and Outlays|GDP" bea.html | head -n 10
+                    echo "===== BEA PCE und GDP mit Datum ====="
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          import re
+
+          class BEAParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.rows = []
+                  self.row = None
+                  self.cell = None
+
+              def handle_starttag(self, tag, attrs):
+                  if tag == "tr":
+                      self.row = []
+                  elif tag in ("td", "th") and self.row is not None:
+                      self.cell = []
+
+              def handle_data(self, data):
+                  if self.cell is not None:
+                      self.cell.append(data)
+
+              def handle_endtag(self, tag):
+                  if tag in ("td", "th") and self.cell is not None:
+                      self.row.append(" ".join(self.cell).strip())
+                      self.cell = None
+                  elif tag == "tr" and self.row is not None:
+                      self.rows.append(self.row)
+                      self.row = None
+
+          parser = BEAParser()
+
+          with open("bea.html", encoding="utf-8") as file:
+              parser.feed(file.read())
+
+          for row in parser.rows:
+              text = " ".join(row)
+              lower = text.lower()
+
+              if "personal income and outlays" in lower or "gdp (" in lower:
+                  print(text)
+          PY
 
           echo "===== CENSUS ====="
           curl -L -s -o /dev/null -w "HTTP %{http_code}\n" \
