@@ -267,6 +267,143 @@ jobs:
           print("BEA-Termine abgerufen:", len(bea_events))
           print("BEA-Jahresdatei:", bea_filename)
 
+                    # ISM-Veröffentlichungskalender abrufen
+          from html.parser import HTMLParser
+          import os
+
+          ISM_URL = "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+          ism_year = datetime.now(eastern).year + 1
+
+          request = urllib.request.Request(
+              ISM_URL,
+              headers={"User-Agent": "Mozilla/5.0 GlobalDataFeed/1.0"}
+          )
+
+          with urllib.request.urlopen(request, timeout=30) as response:
+              ism_html = response.read().decode("utf-8")
+
+          class ISMParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.rows = []
+                  self.cells = []
+                  self.cell_text = []
+                  self.in_row = False
+                  self.in_cell = False
+
+              def handle_starttag(self, tag, attrs):
+                  if tag == "tr":
+                      self.cells = []
+                      self.in_row = True
+                  elif tag in ("td", "th") and self.in_row:
+                      self.cell_text = []
+                      self.in_cell = True
+
+              def handle_data(self, data):
+                  if self.in_cell:
+                      self.cell_text.append(data)
+
+              def handle_endtag(self, tag):
+                  if tag in ("td", "th") and self.in_cell:
+                      value = " ".join(self.cell_text).strip()
+                      self.cells.append(value)
+                      self.in_cell = False
+                  elif tag == "tr" and self.in_row:
+                      self.rows.append(self.cells)
+                      self.in_row = False
+
+          parser = ISMParser()
+          parser.feed(ism_html)
+
+          ism_events = []
+
+          for row in parser.rows:
+              if len(row) < 3:
+                  continue
+
+              month_name = row[0].strip()
+
+              if month_name not in (
+                  "January", "February", "March", "April",
+                  "May", "June", "July", "August",
+                  "September", "October", "November", "December"
+              ):
+                  continue
+
+              for index, category in (
+                  (1, "ISM_MANUFACTURING"),
+                  (2, "ISM_SERVICES")
+              ):
+                  date_match = re.search(
+                      r"([A-Za-z]{3})\.?\s+(\d{1,2})",
+                      row[index]
+                  )
+
+                  if not date_match:
+                      continue
+
+                  release_date = datetime.strptime(
+                      f"{date_match.group(1)} {date_match.group(2)} {ism_year}",
+                      "%b %d %Y"
+                  )
+
+                  title = (
+                      "ISM Manufacturing PMI"
+                      if category == "ISM_MANUFACTURING"
+                      else "ISM Services PMI"
+                  )
+
+                  uid = (
+                      f"ism-{category.lower()}-"
+                      f"{release_date.strftime('%Y%m%d')}"
+                  )
+
+                  ism_events.append({
+                      "dateTime": (
+                          release_date.strftime("%Y%m%d") + "T100000"
+                      ),
+                      "timeZone": "America/New_York",
+                      "allDay": False,
+                      "category": category,
+                      "title": title,
+                      "description": "Offizieller ISM-Veröffentlichungskalender",
+                      "url": ISM_URL,
+                      "uid": uid,
+                      "status": "scheduled"
+                  })
+
+          # ISM-Termine dauerhaft in einer Jahresdatei sichern
+          ism_filename = f"important-events-ism-{ism_year}.json"
+
+          existing_ism_events = {}
+
+          if os.path.exists(ism_filename):
+              with open(ism_filename, "r", encoding="utf-8") as file:
+                  old_data = json.load(file)
+
+              for event in old_data.get("events", []):
+                  existing_ism_events[event["uid"]] = event
+
+          for event in ism_events:
+              existing_ism_events[event["uid"]] = event
+
+          ism_result = {
+              "year": ism_year,
+              "source": "Institute for Supply Management",
+              "sourceUrl": ISM_URL,
+              "status": "scheduled",
+              "events": list(existing_ism_events.values())
+          }
+
+          with open(ism_filename, "w", encoding="utf-8") as file:
+              json.dump(ism_result, file, ensure_ascii=False, indent=2)
+
+          events.extend(ism_events)
+
+          print("ISM-Jahr:", ism_year)
+          print("ISM-Termine abgerufen:", len(ism_events))
+          print("ISM-Jahresdatei:", ism_filename)
+
           # Doppelte Termine anhand ihrer UID entfernen
           unique_events = {}
 
@@ -338,7 +475,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add calendar.json important-events-bea-*.json
+          git add calendar.json important-events-bea-*.json important-events-ism-*.json
           git diff --cached --quiet || (
             git commit -m "Update economic calendar"
             git push
