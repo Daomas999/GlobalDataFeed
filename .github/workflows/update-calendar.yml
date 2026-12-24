@@ -126,6 +126,147 @@ jobs:
 
           print("Zusätzliche Jahresdateien:", len(glob.glob("important-events-*.json")))
 
+                    # BEA-Veröffentlichungskalender abrufen
+          from html.parser import HTMLParser
+          import os
+
+          BEA_URL = "https://www.bea.gov/news/schedule/next-year"
+          eastern = ZoneInfo("America/New_York")
+          bea_year = datetime.now(eastern).year + 1
+
+          request = urllib.request.Request(
+              BEA_URL,
+              headers={"User-Agent": "Mozilla/5.0 GlobalDataFeed/1.0"}
+          )
+
+          with urllib.request.urlopen(request, timeout=30) as response:
+              bea_html = response.read().decode("utf-8")
+
+          class BEAParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.rows = []
+                  self.current = []
+                  self.in_row = False
+
+              def handle_starttag(self, tag, attrs):
+                  if tag == "tr":
+                      self.current = []
+                      self.in_row = True
+
+              def handle_data(self, data):
+                  if self.in_row:
+                      self.current.append(data)
+
+              def handle_endtag(self, tag):
+                  if tag == "tr" and self.in_row:
+                      self.rows.append(" ".join(self.current))
+                      self.in_row = False
+
+          parser = BEAParser()
+          parser.feed(bea_html)
+
+          bea_events = []
+
+          for row in parser.rows:
+              text = re.sub(r"\s+", " ", row).strip()
+
+              title_match = re.search(
+                  r"Personal Income and Outlays|GDP\s*\(",
+                  text,
+                  re.IGNORECASE
+              )
+
+              if not title_match:
+                  continue
+
+              date_match = re.search(
+                  r"\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})\b",
+                  text,
+                  re.IGNORECASE
+              )
+
+              time_match = re.search(
+                  r"\b(\d{1,2}:\d{2})\s*(AM|PM)\b",
+                  text,
+                  re.IGNORECASE
+              )
+
+              if not date_match or not time_match:
+                  continue
+
+              release_date = datetime.strptime(
+                  f"{date_match.group(1)} {date_match.group(2)} {bea_year}",
+                  "%B %d %Y"
+              )
+
+              release_time = datetime.strptime(
+                  time_match.group(1) + " " + time_match.group(2),
+                  "%I:%M %p"
+              )
+
+              title = text[title_match.start():].strip()
+
+              category = (
+                  "PCE"
+                  if "Personal Income and Outlays" in title
+                  else "GDP"
+              )
+
+              uid = (
+                  f"bea-{category.lower()}-"
+                  f"{release_date.strftime('%Y%m%d')}-"
+                  f"{re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')}"
+              )
+
+              bea_events.append({
+                  "dateTime": (
+                      release_date.strftime("%Y%m%d")
+                      + "T"
+                      + release_time.strftime("%H%M%S")
+                  ),
+                  "timeZone": "America/New_York",
+                  "allDay": False,
+                  "category": category,
+                  "title": f"BEA {category} - {title}",
+                  "description": "Offizieller BEA-Veröffentlichungskalender",
+                  "url": BEA_URL,
+                  "uid": uid,
+                  "status": "scheduled"
+              })
+
+          # BEA-Termine dauerhaft in einer Jahresdatei sichern
+          bea_filename = f"important-events-bea-{bea_year}.json"
+
+          existing_bea_events = {}
+
+          if os.path.exists(bea_filename):
+              with open(bea_filename, "r", encoding="utf-8") as file:
+                  old_data = json.load(file)
+
+              for event in old_data.get("events", []):
+                  existing_bea_events[event["uid"]] = event
+
+          for event in bea_events:
+              existing_bea_events[event["uid"]] = event
+
+          bea_result = {
+              "year": bea_year,
+              "source": "Bureau of Economic Analysis",
+              "sourceUrl": BEA_URL,
+              "status": "scheduled",
+              "events": list(existing_bea_events.values())
+          }
+
+          with open(bea_filename, "w", encoding="utf-8") as file:
+              json.dump(bea_result, file, ensure_ascii=False, indent=2)
+
+          events.extend(bea_events)
+
+          print("BEA-Jahr:", bea_year)
+          print("BEA-Termine abgerufen:", len(bea_events))
+          print("BEA-Jahresdatei:", bea_filename)
+
           # Doppelte Termine anhand ihrer UID entfernen
           unique_events = {}
 
@@ -197,7 +338,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add calendar.json
+          git add calendar.json important-events-bea-*.json
           git diff --cached --quiet || (
             git commit -m "Update economic calendar"
             git push
