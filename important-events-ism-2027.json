@@ -3,5 +3,270 @@
   "source": "Institute for Supply Management",
   "sourceUrl": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
   "status": "scheduled",
-  "events": []
+  "events": [
+    {
+      "dateTime": "20270105T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_MANUFACTURING",
+      "title": "ISM Manufacturing PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270105",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270107T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_SERVICES",
+      "title": "ISM Services PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270107",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270201T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_MANUFACTURING",
+      "title": "ISM Manufacturing PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270201",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270203T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_SERVICES",
+      "title": "ISM Services PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270203",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270301T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_MANUFACTURING",
+      "title": "ISM Manufacturing PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270301",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270303T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_SERVICES",
+      "title": "ISM Services PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270303",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270401T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_MANUFACTURING",
+      "title": "ISM Manufacturing PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270401",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270405T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_SERVICES",
+      "title": "ISM Services PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270405",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270503T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_MANUFACTURING",
+      "title": "ISM Manufacturing PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270503",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270505T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_SERVICES",
+      "title": "ISM Services PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270505",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270601T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_MANUFACTURING",
+      "title": "ISM Manufacturing PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270601",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270603T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_SERVICES",
+      "title": "ISM Services PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270603",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270701T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_MANUFACTURING",
+      "title": "ISM Manufacturing PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270701",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270706T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_SERVICES",
+      "title": "ISM Services PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270706",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270802T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_MANUFACTURING",
+      "title": "ISM Manufacturing PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270802",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270804T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_SERVICES",
+      "title": "ISM Services PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270804",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270901T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_MANUFACTURING",
+      "title": "ISM Manufacturing PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270901",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270903T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_SERVICES",
+      "title": "ISM Services PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270903",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271001T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_MANUFACTURING",
+      "title": "ISM Manufacturing PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20271001",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271005T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_SERVICES",
+      "title": "ISM Services PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20271005",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271101T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_MANUFACTURING",
+      "title": "ISM Manufacturing PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20271101",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271103T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_SERVICES",
+      "title": "ISM Services PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20271103",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271201T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_MANUFACTURING",
+      "title": "ISM Manufacturing PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20271201",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271203T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "category": "ISM_SERVICES",
+      "title": "ISM Services PMI",
+      "description": "Offizieller ISM-Veröffentlichungskalender",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20271203",
+      "status": "scheduled"
+    }
+  ]
 }
