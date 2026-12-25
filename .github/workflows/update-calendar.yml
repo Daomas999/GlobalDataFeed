@@ -514,7 +514,13 @@ jobs:
               "sourceUrl": BLS_URL,
               "updatedAt": datetime.now(timezone.utc).isoformat(),
               "eventCount": len(events),
-              "events": events
+              "sourceStatus": {
+                  "BLS": "success",
+                  "BEA": bea_status,
+                  "ISM": ism_status,
+                  "FED": "manual"
+              },
+          "events": events
           }
 
           save_json("calendar.json", result)
