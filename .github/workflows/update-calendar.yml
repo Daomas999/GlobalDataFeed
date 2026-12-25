@@ -245,10 +245,23 @@ jobs:
                   old_data = json.load(file)
 
               for event in old_data.get("events", []):
-                  existing_bea_events[event["uid"]] = event
+                  old_uid = event.get("uid", "")
 
-          for event in bea_events:
-              existing_bea_events[event["uid"]] = event
+                  category = event.get("category", "")
+                  date_value = event.get("dateTime", "")
+
+                  if category in ("ISM_MANUFACTURING", "ISM_SERVICES") and len(date_value) >= 8:
+                      year = date_value[:4]
+                      month = date_value[4:6]
+
+                      new_uid = f"ism-{category.lower()}-{year}-{month}"
+
+                      event["uid"] = new_uid
+
+                  existing_ism_events[event["uid"]] = event
+
+           for event in bea_events:
+               existing_bea_events[event["uid"]] = event
 
           bea_result = {
               "year": bea_year,
