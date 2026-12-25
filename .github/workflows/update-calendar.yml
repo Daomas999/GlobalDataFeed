@@ -17,30 +17,71 @@ jobs:
       - name: Repository auschecken
         uses: actions/checkout@v4
 
-      - name: BLS-Kalender abrufen und aufbereiten
+      - name: Wirtschaftskalender aktualisieren
         run: |
           python - <<'PY'
           import urllib.request
           import json
           import glob
           import re
+          import os
           from datetime import datetime, timezone
           from zoneinfo import ZoneInfo
+          from html.parser import HTMLParser
 
-          URL = "https://www.bls.gov/schedule/news_release/bls.ics"
+          EASTERN = ZoneInfo("America/New_York")
+          NOW = datetime.now(EASTERN)
+          YEAR = NOW.year + 1
 
-          request = urllib.request.Request(
-              URL,
-              headers={
-                  "User-Agent": "Mozilla/5.0 GlobalDataFeed/1.0",
-                  "Accept": "text/calendar,*/*"
-              }
-          )
+          def fetch_url(url):
+              request = urllib.request.Request(
+                  url,
+                  headers={
+                      "User-Agent": "Mozilla/5.0 GlobalDataFeed/1.0",
+                      "Accept": "text/html,text/calendar,*/*"
+                  }
+              )
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  return response.read().decode("utf-8")
 
-          with urllib.request.urlopen(request, timeout=30) as response:
-              calendar_text = response.read().decode("utf-8")
+          def save_json(filename, data):
+              with open(filename, "w", encoding="utf-8") as file:
+                  json.dump(data, file, ensure_ascii=False, indent=2)
 
-          # Zeilenumbrüche innerhalb langer ICS-Einträge auflösen.
+          def load_json(filename):
+              if not os.path.exists(filename):
+                  return {}
+              with open(filename, "r", encoding="utf-8") as file:
+                  return json.load(file)
+
+          def stable_uid(event, source):
+              category = event.get("category", "")
+              date_value = event.get("dateTime", "")
+
+              if len(date_value) < 6:
+                  return event.get("uid", "")
+
+              year = date_value[:4]
+              month = date_value[4:6]
+
+              if source == "ism" and category in (
+                  "ISM_MANUFACTURING", "ISM_SERVICES"
+              ):
+                  return f"ism-{category.lower()}-{year}-{month}"
+
+              if source == "bea" and category in ("PCE", "GDP"):
+                  return f"bea-{category.lower()}-{year}-{month}"
+
+              return event.get("uid", "")
+
+          # --------------------------------------------------
+          # 1. BLS-Kalender abrufen
+          # --------------------------------------------------
+
+          BLS_URL = "https://www.bls.gov/schedule/news_release/bls.ics"
+
+          calendar_text = fetch_url(BLS_URL)
+
           lines = calendar_text.replace("\r\n", "\n").split("\n")
           unfolded = []
 
@@ -92,9 +133,10 @@ jobs:
 
               if name == "DTSTART":
                   tzid = ""
+
                   for part in key.split(";")[1:]:
                       if part.upper().startswith("TZID="):
-                          tzid = part.split("=", 1)[1]
+                          tzid = part.split("=", 1)[1].strip('"')
 
                   current["DTSTART"] = {
                       "value": value,
@@ -105,42 +147,15 @@ jobs:
               elif name in ("SUMMARY", "DESCRIPTION", "URL", "UID"):
                   current[name] = unescape(value)
 
+          print("BLS-Termine abgerufen:", len(events))
 
-          # Alle vorhandenen Jahresdateien mit wichtigen Terminen einlesen
-          for filename in sorted(glob.glob("important-events-*.json")):
-              with open(filename, "r", encoding="utf-8") as file:
-                  important_calendar = json.load(file)
-
-              for event in important_calendar.get("events", []):
-                  events.append({
-                      "dateTime": event["dateTime"],
-                      "timeZone": event.get("timeZone", "US-Eastern"),
-                      "allDay": event.get("allDay", False),
-                      "title": event["title"],
-                      "description": event.get("category", ""),
-                      "url": event.get("url", ""),
-                      "uid": event.get("uid", ""),
-                      "category": event.get("category", ""),
-                      "status": event.get("status", "scheduled")
-                  })
-
-          print("Zusätzliche Jahresdateien:", len(glob.glob("important-events-*.json")))
-
-                    # BEA-Veröffentlichungskalender abrufen
-          from html.parser import HTMLParser
-          import os
+          # --------------------------------------------------
+          # 2. BEA-Kalender abrufen und Jahresdatei aktualisieren
+          # --------------------------------------------------
 
           BEA_URL = "https://www.bea.gov/news/schedule/next-year"
-          eastern = ZoneInfo("America/New_York")
-          bea_year = datetime.now(eastern).year + 1
-
-          request = urllib.request.Request(
-              BEA_URL,
-              headers={"User-Agent": "Mozilla/5.0 GlobalDataFeed/1.0"}
-          )
-
-          with urllib.request.urlopen(request, timeout=30) as response:
-              bea_html = response.read().decode("utf-8")
+          bea_events = []
+          bea_status = "error"
 
           class BEAParser(HTMLParser):
               def __init__(self):
@@ -163,141 +178,118 @@ jobs:
                       self.rows.append(" ".join(self.current))
                       self.in_row = False
 
-          parser = BEAParser()
-          parser.feed(bea_html)
+          try:
+              bea_html = fetch_url(BEA_URL)
+              parser = BEAParser()
+              parser.feed(bea_html)
 
-          bea_events = []
+              for row in parser.rows:
+                  text = re.sub(r"\s+", " ", row).strip()
 
-          for row in parser.rows:
-              text = re.sub(r"\s+", " ", row).strip()
+                  title_match = re.search(
+                      r"Personal Income and Outlays|GDP\s*\(",
+                      text,
+                      re.IGNORECASE
+                  )
 
-              title_match = re.search(
-                  r"Personal Income and Outlays|GDP\s*\(",
-                  text,
-                  re.IGNORECASE
-              )
+                  if not title_match:
+                      continue
 
-              if not title_match:
-                  continue
+                  date_match = re.search(
+                      r"\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})\b",
+                      text,
+                      re.IGNORECASE
+                  )
 
-              date_match = re.search(
-                  r"\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})\b",
-                  text,
-                  re.IGNORECASE
-              )
+                  time_match = re.search(
+                      r"\b(\d{1,2}:\d{2})\s*(AM|PM)\b",
+                      text,
+                      re.IGNORECASE
+                  )
 
-              time_match = re.search(
-                  r"\b(\d{1,2}:\d{2})\s*(AM|PM)\b",
-                  text,
-                  re.IGNORECASE
-              )
+                  if not date_match or not time_match:
+                      continue
 
-              if not date_match or not time_match:
-                  continue
+                  release_date = datetime.strptime(
+                      f"{date_match.group(1)} {date_match.group(2)} {YEAR}",
+                      "%B %d %Y"
+                  )
 
-              release_date = datetime.strptime(
-                  f"{date_match.group(1)} {date_match.group(2)} {bea_year}",
-                  "%B %d %Y"
-              )
+                  release_time = datetime.strptime(
+                      time_match.group(1) + " " + time_match.group(2),
+                      "%I:%M %p"
+                  )
 
-              release_time = datetime.strptime(
-                  time_match.group(1) + " " + time_match.group(2),
-                  "%I:%M %p"
-              )
+                  title = text[title_match.start():].strip()
 
-              title = text[title_match.start():].strip()
+                  category = (
+                      "PCE"
+                      if "Personal Income and Outlays" in title
+                      else "GDP"
+                  )
 
-              category = (
-                  "PCE"
-                  if "Personal Income and Outlays" in title
-                  else "GDP"
-              )
+                  uid = f"bea-{category.lower()}-{release_date.strftime('%Y-%m')}"
 
-              uid = (
-                  f"bea-{category.lower()}-"
-                  f"{release_date.strftime('%Y%m%d')}-"
-                  f"{re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')}"
-              )
+                  bea_events.append({
+                      "dateTime": (
+                          release_date.strftime("%Y%m%d")
+                          + "T"
+                          + release_time.strftime("%H%M%S")
+                      ),
+                      "timeZone": "America/New_York",
+                      "allDay": False,
+                      "category": category,
+                      "title": f"BEA {category} - {title}",
+                      "description": "Offizieller BEA-Veröffentlichungskalender",
+                      "url": BEA_URL,
+                      "uid": uid,
+                      "status": "scheduled"
+                  })
 
-              bea_events.append({
-                  "dateTime": (
-                      release_date.strftime("%Y%m%d")
-                      + "T"
-                      + release_time.strftime("%H%M%S")
-                  ),
-                  "timeZone": "America/New_York",
-                  "allDay": False,
-                  "category": category,
-                  "title": f"BEA {category} - {title}",
-                  "description": "Offizieller BEA-Veröffentlichungskalender",
-                  "url": BEA_URL,
-                  "uid": uid,
-                  "status": "scheduled"
-              })
+              if bea_events:
+                  bea_status = "success"
+              else:
+                  bea_status = "no_data"
 
-          # BEA-Termine dauerhaft in einer Jahresdatei sichern
-          bea_filename = f"important-events-bea-{bea_year}.json"
+          except Exception as error:
+              print("BEA-Abruf fehlgeschlagen:", str(error))
 
-          existing_bea_events = {}
+          bea_filename = f"important-events-bea-{YEAR}.json"
+          old_bea = load_json(bea_filename)
+          bea_events_by_uid = {}
 
-          if os.path.exists(bea_filename):
-              with open(bea_filename, "r", encoding="utf-8") as file:
-                  old_data = json.load(file)
+          # Alte Kennungen auf das neue Schema umstellen
+          for event in old_bea.get("events", []):
+              event["uid"] = stable_uid(event, "bea")
+              if event["uid"]:
+                  bea_events_by_uid[event["uid"]] = event
 
-              for event in old_data.get("events", []):
-                  old_uid = event.get("uid", "")
-
-                  category = event.get("category", "")
-                  date_value = event.get("dateTime", "")
-
-                  if category in ("ISM_MANUFACTURING", "ISM_SERVICES") and len(date_value) >= 8:
-                      year = date_value[:4]
-                      month = date_value[4:6]
-
-                      new_uid = f"ism-{category.lower()}-{year}-{month}"
-
-                      event["uid"] = new_uid
-
-                  existing_ism_events[event["uid"]] = event
-
-           for event in bea_events:
-               existing_bea_events[event["uid"]] = event
+          # Neue Daten überschreiben passende alte Einträge
+          for event in bea_events:
+              bea_events_by_uid[event["uid"]] = event
 
           bea_result = {
-              "year": bea_year,
+              "year": YEAR,
               "source": "Bureau of Economic Analysis",
               "sourceUrl": BEA_URL,
-              "status": "scheduled",
-              "events": list(existing_bea_events.values())
+              "sourceStatus": bea_status,
+              "lastCheckedAt": datetime.now(timezone.utc).isoformat(),
+              "events": list(bea_events_by_uid.values())
           }
 
-          with open(bea_filename, "w", encoding="utf-8") as file:
-              json.dump(bea_result, file, ensure_ascii=False, indent=2)
+          save_json(bea_filename, bea_result)
 
-          events.extend(bea_events)
-
-          print("BEA-Jahr:", bea_year)
+          print("BEA-Jahr:", YEAR)
           print("BEA-Termine abgerufen:", len(bea_events))
-          print("BEA-Jahresdatei:", bea_filename)
+          print("BEA-Status:", bea_status)
 
-                    # ISM-Veröffentlichungskalender abrufen
-          from html.parser import HTMLParser
-          import os
+          # --------------------------------------------------
+          # 3. ISM-Kalender abrufen und Jahresdatei aktualisieren
+          # --------------------------------------------------
 
           ISM_URL = "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
-          ism_year = datetime.now(eastern).year + 1
-
-          request = urllib.request.Request(
-              ISM_URL,
-              headers={"User-Agent": "Mozilla/5.0 GlobalDataFeed/1.0"}
-          )
-
-          with urllib.request.urlopen(request, timeout=30) as response:
-              ism_html = response.read().decode("utf-8")
-
-          print("ISM HTML Länge:", len(ism_html))
-          print("ISM enthält 2027:", "2027" in ism_html)
-          print("ISM HTML Anfang:", ism_html[:500])
+          ism_events = []
+          ism_status = "error"
 
           class ISMParser(HTMLParser):
               def __init__(self):
@@ -322,171 +314,210 @@ jobs:
 
               def handle_endtag(self, tag):
                   if tag in ("td", "th") and self.in_cell:
-                      value = " ".join(self.cell_text).strip()
-                      self.cells.append(value)
+                      self.cells.append(" ".join(self.cell_text).strip())
                       self.in_cell = False
                   elif tag == "tr" and self.in_row:
                       self.rows.append(self.cells)
                       self.in_row = False
 
-          parser = ISMParser()
-          parser.feed(ism_html)
+          try:
+              ism_html = fetch_url(ISM_URL)
 
-          print("ISM-Tabellenzeilen:", len(parser.rows))
-          for row in parser.rows:
-              print("ISM-ROW:", row)
+              print("ISM HTML Länge:", len(ism_html))
+              print("ISM enthält 2027:", str(YEAR) in ism_html)
 
-          ism_events = []
+              # CAPTCHA-Seiten nicht als erfolgreiche Daten behandeln
+              if "captcha_form" in ism_html.lower() or "recaptcha" in ism_html.lower():
+                  ism_status = "blocked"
+                  print("ISM-Abruf durch CAPTCHA blockiert.")
 
-          for row in parser.rows:
-              if len(row) < 3:
-                  continue
+              else:
+                  parser = ISMParser()
+                  parser.feed(ism_html)
 
-              month_name = row[0].strip()
+                  for row in parser.rows:
+                      if len(row) < 3:
+                          continue
 
-              if month_name not in (
-                  "January", "February", "March", "April",
-                  "May", "June", "July", "August",
-                  "September", "October", "November", "December"
-              ):
-                  continue
+                      month_name = row[0].strip()
 
-              for index, category in (
-                  (1, "ISM_MANUFACTURING"),
-                  (2, "ISM_SERVICES")
-              ):
-                  date_match = re.search(
-                      r"([A-Za-z]{3})\.?\s+(\d{1,2})",
-                      row[index]
-                  )
+                      if month_name not in (
+                          "January", "February", "March", "April",
+                          "May", "June", "July", "August",
+                          "September", "October", "November", "December"
+                      ):
+                          continue
 
-                  if not date_match:
-                      continue
+                      for index, category in (
+                          (1, "ISM_MANUFACTURING"),
+                          (2, "ISM_SERVICES")
+                      ):
+                          date_match = re.search(
+                              r"([A-Za-z]{3})\.?\s+(\d{1,2})",
+                              row[index]
+                          )
 
-                  release_date = datetime.strptime(
-                      f"{date_match.group(1)} {date_match.group(2)} {ism_year}",
-                      "%b %d %Y"
-                  )
+                          if not date_match:
+                              continue
 
-                  title = (
-                      "ISM Manufacturing PMI"
-                      if category == "ISM_MANUFACTURING"
-                      else "ISM Services PMI"
-                  )
+                          release_date = datetime.strptime(
+                              f"{date_match.group(1)} {date_match.group(2)} {YEAR}",
+                              "%b %d %Y"
+                          )
 
-                  uid = (
-                      f"ism-{category.lower()}-"
-                      f"{ism_year}-{release_date.month:02d}"
-                  )
+                          title = (
+                              "ISM Manufacturing PMI"
+                              if category == "ISM_MANUFACTURING"
+                              else "ISM Services PMI"
+                          )
 
-                  ism_events.append({
-                      "dateTime": (
-                          release_date.strftime("%Y%m%d") + "T100000"
-                      ),
-                      "timeZone": "America/New_York",
-                      "allDay": False,
-                      "category": category,
-                      "title": title,
-                      "description": "Offizieller ISM-Veröffentlichungskalender",
-                      "url": ISM_URL,
-                      "uid": uid,
-                      "status": "scheduled"
-                  })
+                          uid = (
+                              f"ism-{category.lower()}-"
+                              f"{YEAR}-{release_date.month:02d}"
+                          )
 
-          # ISM-Termine dauerhaft in einer Jahresdatei sichern
-          ism_filename = f"important-events-ism-{ism_year}.json"
+                          ism_events.append({
+                              "dateTime": release_date.strftime("%Y%m%d") + "T100000",
+                              "timeZone": "America/New_York",
+                              "allDay": False,
+                              "category": category,
+                              "title": title,
+                              "description": "Offizieller ISM-Veröffentlichungskalender",
+                              "url": ISM_URL,
+                              "uid": uid,
+                              "status": "scheduled"
+                          })
 
-          existing_ism_events = {}
+                  if ism_events:
+                      ism_status = "success"
+                  else:
+                      ism_status = "no_data"
 
-          if os.path.exists(ism_filename):
-              with open(ism_filename, "r", encoding="utf-8") as file:
-                  old_data = json.load(file)
+          except Exception as error:
+              print("ISM-Abruf fehlgeschlagen:", str(error))
 
-              for event in old_data.get("events", []):
-                  existing_ism_events[event["uid"]] = event
+          ism_filename = f"important-events-ism-{YEAR}.json"
+          old_ism = load_json(ism_filename)
+          ism_events_by_uid = {}
 
+          # Alte Kennungen auf das neue Schema umstellen
+          for event in old_ism.get("events", []):
+              event["uid"] = stable_uid(event, "ism")
+              if event["uid"]:
+                  ism_events_by_uid[event["uid"]] = event
+
+          # Neue Daten überschreiben passende alte Einträge
           for event in ism_events:
-              existing_ism_events[event["uid"]] = event
+              ism_events_by_uid[event["uid"]] = event
 
           ism_result = {
-              "year": ism_year,
+              "year": YEAR,
               "source": "Institute for Supply Management",
               "sourceUrl": ISM_URL,
-              "status": "scheduled",
-              "events": list(existing_ism_events.values())
+              "sourceStatus": ism_status,
+              "lastCheckedAt": datetime.now(timezone.utc).isoformat(),
+              "events": list(ism_events_by_uid.values())
           }
 
-          with open(ism_filename, "w", encoding="utf-8") as file:
-              json.dump(ism_result, file, ensure_ascii=False, indent=2)
+          save_json(ism_filename, ism_result)
 
-          events.extend(ism_events)
-
-          print("ISM-Jahr:", ism_year)
+          print("ISM-Jahr:", YEAR)
           print("ISM-Termine abgerufen:", len(ism_events))
-          print("ISM-Jahresdatei:", ism_filename)
+          print("ISM-Status:", ism_status)
 
-          # Doppelte Termine anhand ihrer UID entfernen
+          # --------------------------------------------------
+          # 4. Alle Jahresdateien erst jetzt einlesen
+          # --------------------------------------------------
+
+          for filename in sorted(glob.glob("important-events-*.json")):
+              data = load_json(filename)
+
+              for event in data.get("events", []):
+                  events.append({
+                      "dateTime": event["dateTime"],
+                      "timeZone": event.get("timeZone", "America/New_York"),
+                      "allDay": event.get("allDay", False),
+                      "title": event["title"],
+                      "description": event.get("category", ""),
+                      "url": event.get("url", ""),
+                      "uid": event.get("uid", ""),
+                      "category": event.get("category", ""),
+                      "status": event.get("status", "scheduled")
+                  })
+
+          print(
+              "Zusätzliche Jahresdateien:",
+              len(glob.glob("important-events-*.json"))
+          )
+
+          # --------------------------------------------------
+          # 5. Doppelte Termine entfernen
+          # --------------------------------------------------
+
           unique_events = {}
 
           for event in events:
               uid = event.get("uid", "")
+
               if uid:
                   unique_events[uid] = event
               else:
-                  unique_events[f"{event['dateTime']}_{event['title']}"] = event
+                  unique_events[
+                      f"{event['dateTime']}_{event['title']}"
+                  ] = event
 
           events = list(unique_events.values())
 
           print("Termine nach Dublettenprüfung:", len(events))
-          
-          # Vergangene Termine entfernen und alle Termine chronologisch sortieren
-          eastern = ZoneInfo("America/New_York")
-          now_eastern = datetime.now(eastern)
+
+          # --------------------------------------------------
+          # 6. Vergangene Termine entfernen und sortieren
+          # --------------------------------------------------
 
           def event_sort_key(event):
               value = event["dateTime"]
 
               if event.get("allDay"):
-                  event_date = datetime.strptime(
-                      value, "%Y%m%d"
-                  ).date()
+                  event_date = datetime.strptime(value, "%Y%m%d").date()
                   return datetime.combine(
-                      event_date, datetime.min.time(), tzinfo=eastern
+                      event_date,
+                      datetime.min.time(),
+                      tzinfo=EASTERN
                   )
 
-              event_time = datetime.strptime(
-                  value, "%Y%m%dT%H%M%S"
-              )
-
+              event_time = datetime.strptime(value, "%Y%m%dT%H%M%S")
               tzid = event.get("timeZone") or "America/New_York"
 
               try:
                   event_zone = ZoneInfo(tzid)
               except Exception:
-                  event_zone = eastern
+                  event_zone = EASTERN
 
               return event_time.replace(tzinfo=event_zone)
 
           events = [
               event for event in events
-              if event_sort_key(event) >= now_eastern
+              if event_sort_key(event) >= NOW
           ]
 
           events.sort(key=event_sort_key)
 
           print("Zukünftige Termine insgesamt:", len(events))
 
+          # --------------------------------------------------
+          # 7. Gesamtkalender erstellen
+          # --------------------------------------------------
+
           result = {
               "status": "success",
               "source": "U.S. Bureau of Labor Statistics",
-              "sourceUrl": URL,
+              "sourceUrl": BLS_URL,
               "updatedAt": datetime.now(timezone.utc).isoformat(),
               "eventCount": len(events),
               "events": events
           }
 
-          with open("calendar.json", "w", encoding="utf-8") as file:
-              json.dump(result, file, ensure_ascii=False, indent=2)
+          save_json("calendar.json", result)
 
           print("Kalender erfolgreich erstellt.")
           print("Gefundene Termine:", len(events))
@@ -496,13 +527,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add calendar.json important-events-bea-*.json important-events-ism-*.json
+          git add calendar.json important-events-*.json
           git diff --cached --quiet || (
             git commit -m "Update economic calendar"
             git push
           )
 
-          
       - name: Kalender an Cloudflare übertragen
         env:
           CLOUDFLARE_UPDATE_URL: ${{ secrets.CLOUDFLARE_UPDATE_URL }}
@@ -513,4 +543,3 @@ jobs:
             --header "Content-Type: application/json" \
             --header "X-Update-Secret: $CLOUDFLARE_UPDATE_SECRET" \
             --data-binary @calendar.json
-
