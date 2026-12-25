@@ -2,8 +2,8 @@
   "status": "success",
   "source": "U.S. Bureau of Labor Statistics",
   "sourceUrl": "https://www.bls.gov/schedule/news_release/bls.ics",
-  "updatedAt": "2026-12-25T06:55:01.176010+00:00",
-  "eventCount": 81,
+  "updatedAt": "2026-12-25T11:43:17.387725+00:00",
+  "eventCount": 105,
   "events": [
     {
       "dateTime": "20261230T100000",
@@ -23,6 +23,28 @@
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
       "uid": "bls-jolts-20270105",
       "category": "JOLTS",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270105T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Manufacturing PMI",
+      "description": "ISM_MANUFACTURING",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270105",
+      "category": "ISM_MANUFACTURING",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270107T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Services PMI",
+      "description": "ISM_SERVICES",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270107",
+      "category": "ISM_SERVICES",
       "status": "scheduled"
     },
     {
@@ -92,6 +114,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270201T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Manufacturing PMI",
+      "description": "ISM_MANUFACTURING",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270201",
+      "category": "ISM_MANUFACTURING",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270202T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -100,6 +133,17 @@
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
       "uid": "bls-jolts-20270202",
       "category": "JOLTS",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270203T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Services PMI",
+      "description": "ISM_SERVICES",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270203",
+      "category": "ISM_SERVICES",
       "status": "scheduled"
     },
     {
@@ -155,6 +199,28 @@
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
       "uid": "bea-pce-20270225-personal-income-and-outlays-january-2027",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270301T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Manufacturing PMI",
+      "description": "ISM_MANUFACTURING",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270301",
+      "category": "ISM_MANUFACTURING",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270303T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Services PMI",
+      "description": "ISM_SERVICES",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270303",
+      "category": "ISM_SERVICES",
       "status": "scheduled"
     },
     {
@@ -246,6 +312,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270401T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Manufacturing PMI",
+      "description": "ISM_MANUFACTURING",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270401",
+      "category": "ISM_MANUFACTURING",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270402T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -254,6 +331,17 @@
       "url": "https://www.bls.gov/schedule/news_release/empSit.htm",
       "uid": "bls-nfp-20270402",
       "category": "NFP",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270405T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Services PMI",
+      "description": "ISM_SERVICES",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270405",
+      "category": "ISM_SERVICES",
       "status": "scheduled"
     },
     {
@@ -312,6 +400,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270503T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Manufacturing PMI",
+      "description": "ISM_MANUFACTURING",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270503",
+      "category": "ISM_MANUFACTURING",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270504T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -320,6 +419,17 @@
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
       "uid": "bls-jolts-20270504",
       "category": "JOLTS",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270505T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Services PMI",
+      "description": "ISM_SERVICES",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270505",
+      "category": "ISM_SERVICES",
       "status": "scheduled"
     },
     {
@@ -378,6 +488,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270601T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Manufacturing PMI",
+      "description": "ISM_MANUFACTURING",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270601",
+      "category": "ISM_MANUFACTURING",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270602T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -386,6 +507,17 @@
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
       "uid": "bls-jolts-20270602",
       "category": "JOLTS",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270603T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Services PMI",
+      "description": "ISM_SERVICES",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270603",
+      "category": "ISM_SERVICES",
       "status": "scheduled"
     },
     {
@@ -466,6 +598,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270701T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Manufacturing PMI",
+      "description": "ISM_MANUFACTURING",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270701",
+      "category": "ISM_MANUFACTURING",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270702T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -474,6 +617,17 @@
       "url": "https://www.bls.gov/schedule/news_release/empSit.htm",
       "uid": "bls-nfp-20270702",
       "category": "NFP",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270706T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Services PMI",
+      "description": "ISM_SERVICES",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270706",
+      "category": "ISM_SERVICES",
       "status": "scheduled"
     },
     {
@@ -532,6 +686,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270802T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Manufacturing PMI",
+      "description": "ISM_MANUFACTURING",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270802",
+      "category": "ISM_MANUFACTURING",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270803T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -540,6 +705,17 @@
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
       "uid": "bls-jolts-20270803",
       "category": "JOLTS",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270804T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Services PMI",
+      "description": "ISM_SERVICES",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270804",
+      "category": "ISM_SERVICES",
       "status": "scheduled"
     },
     {
@@ -609,6 +785,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270901T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Manufacturing PMI",
+      "description": "ISM_MANUFACTURING",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20270901",
+      "category": "ISM_MANUFACTURING",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270903T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -617,6 +804,17 @@
       "url": "https://www.bls.gov/schedule/news_release/empSit.htm",
       "uid": "bls-nfp-20270903",
       "category": "NFP",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270903T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Services PMI",
+      "description": "ISM_SERVICES",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20270903",
+      "category": "ISM_SERVICES",
       "status": "scheduled"
     },
     {
@@ -675,6 +873,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20271001T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Manufacturing PMI",
+      "description": "ISM_MANUFACTURING",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20271001",
+      "category": "ISM_MANUFACTURING",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20271005T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -683,6 +892,17 @@
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
       "uid": "bls-jolts-20271005",
       "category": "JOLTS",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271005T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Services PMI",
+      "description": "ISM_SERVICES",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20271005",
+      "category": "ISM_SERVICES",
       "status": "scheduled"
     },
     {
@@ -752,6 +972,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20271101T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Manufacturing PMI",
+      "description": "ISM_MANUFACTURING",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20271101",
+      "category": "ISM_MANUFACTURING",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20271102T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -760,6 +991,17 @@
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
       "uid": "bls-jolts-20271102",
       "category": "JOLTS",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271103T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Services PMI",
+      "description": "ISM_SERVICES",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20271103",
+      "category": "ISM_SERVICES",
       "status": "scheduled"
     },
     {
@@ -840,6 +1082,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20271201T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Manufacturing PMI",
+      "description": "ISM_MANUFACTURING",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_manufacturing-20271201",
+      "category": "ISM_MANUFACTURING",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20271203T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -848,6 +1101,17 @@
       "url": "https://www.bls.gov/schedule/news_release/empSit.htm",
       "uid": "bls-nfp-20271203",
       "category": "NFP",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271203T100000",
+      "timeZone": "America/New_York",
+      "allDay": false,
+      "title": "ISM Services PMI",
+      "description": "ISM_SERVICES",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "uid": "ism-ism_services-20271203",
+      "category": "ISM_SERVICES",
       "status": "scheduled"
     },
     {
