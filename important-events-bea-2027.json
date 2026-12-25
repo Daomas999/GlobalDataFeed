@@ -2,7 +2,8 @@
   "year": 2027,
   "source": "Bureau of Economic Analysis",
   "sourceUrl": "https://www.bea.gov/news/schedule/next-year",
-  "status": "scheduled",
+  "sourceStatus": "success",
+  "lastCheckedAt": "2026-12-25T12:29:52.068006+00:00",
   "events": [
     {
       "dateTime": "20270128T083000",
@@ -12,7 +13,7 @@
       "title": "BEA GDP - GDP (Advance Estimate), 4th Quarter and Year 2026",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-gdp-20270128-gdp-advance-estimate-4th-quarter-and-year-2026",
+      "uid": "bea-gdp-2027-01",
       "status": "scheduled"
     },
     {
@@ -23,7 +24,7 @@
       "title": "BEA PCE - Personal Income and Outlays, December 2026",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-pce-20270128-personal-income-and-outlays-december-2026",
+      "uid": "bea-pce-2027-01",
       "status": "scheduled"
     },
     {
@@ -34,7 +35,7 @@
       "title": "BEA GDP - GDP (Second Estimate), 4th Quarter and Year 2026",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-gdp-20270225-gdp-second-estimate-4th-quarter-and-year-2026",
+      "uid": "bea-gdp-2027-02",
       "status": "scheduled"
     },
     {
@@ -45,7 +46,7 @@
       "title": "BEA PCE - Personal Income and Outlays, January 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-pce-20270225-personal-income-and-outlays-january-2027",
+      "uid": "bea-pce-2027-02",
       "status": "scheduled"
     },
     {
@@ -56,7 +57,7 @@
       "title": "BEA GDP - GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 4th Quarter and Year 2026",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-gdp-20270331-gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-4th-quarter-and-year-2026",
+      "uid": "bea-gdp-2027-03",
       "status": "scheduled"
     },
     {
@@ -67,7 +68,7 @@
       "title": "BEA PCE - Personal Income and Outlays, February 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-pce-20270331-personal-income-and-outlays-february-2027",
+      "uid": "bea-pce-2027-03",
       "status": "scheduled"
     },
     {
@@ -78,7 +79,7 @@
       "title": "BEA GDP - GDP (Advance Estimate), 1st Quarter 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-gdp-20270429-gdp-advance-estimate-1st-quarter-2027",
+      "uid": "bea-gdp-2027-04",
       "status": "scheduled"
     },
     {
@@ -89,7 +90,7 @@
       "title": "BEA PCE - Personal Income and Outlays, March 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-pce-20270429-personal-income-and-outlays-march-2027",
+      "uid": "bea-pce-2027-04",
       "status": "scheduled"
     },
     {
@@ -100,7 +101,7 @@
       "title": "BEA GDP - GDP (Second Estimate) and Corporate Profits, 1st Quarter 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-gdp-20270527-gdp-second-estimate-and-corporate-profits-1st-quarter-2027",
+      "uid": "bea-gdp-2027-05",
       "status": "scheduled"
     },
     {
@@ -111,7 +112,7 @@
       "title": "BEA PCE - Personal Income and Outlays, April 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-pce-20270527-personal-income-and-outlays-april-2027",
+      "uid": "bea-pce-2027-05",
       "status": "scheduled"
     },
     {
@@ -122,7 +123,7 @@
       "title": "BEA GDP - GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 1st Quarter 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-gdp-20270625-gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-1st-quarter-2027",
+      "uid": "bea-gdp-2027-06",
       "status": "scheduled"
     },
     {
@@ -133,7 +134,7 @@
       "title": "BEA PCE - Personal Income and Outlays, May 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-pce-20270625-personal-income-and-outlays-may-2027",
+      "uid": "bea-pce-2027-06",
       "status": "scheduled"
     },
     {
@@ -144,7 +145,7 @@
       "title": "BEA GDP - GDP (Advance Estimate), 2nd Quarter 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-gdp-20270729-gdp-advance-estimate-2nd-quarter-2027",
+      "uid": "bea-gdp-2027-07",
       "status": "scheduled"
     },
     {
@@ -155,7 +156,7 @@
       "title": "BEA PCE - Personal Income and Outlays, June 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-pce-20270729-personal-income-and-outlays-june-2027",
+      "uid": "bea-pce-2027-07",
       "status": "scheduled"
     },
     {
@@ -166,7 +167,7 @@
       "title": "BEA GDP - GDP (Second Estimate) and Corporate Profits, 2nd Quarter 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-gdp-20270825-gdp-second-estimate-and-corporate-profits-2nd-quarter-2027",
+      "uid": "bea-gdp-2027-08",
       "status": "scheduled"
     },
     {
@@ -177,7 +178,7 @@
       "title": "BEA PCE - Personal Income and Outlays, July 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-pce-20270825-personal-income-and-outlays-july-2027",
+      "uid": "bea-pce-2027-08",
       "status": "scheduled"
     },
     {
@@ -188,7 +189,7 @@
       "title": "BEA GDP - GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 2nd Quarter 2027; State Consumer Spending, 2026",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-gdp-20270930-gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-2nd-quarter-2027-state-consumer-spending-2026",
+      "uid": "bea-gdp-2027-09",
       "status": "scheduled"
     },
     {
@@ -199,7 +200,7 @@
       "title": "BEA PCE - Personal Income and Outlays, August 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-pce-20270930-personal-income-and-outlays-august-2027",
+      "uid": "bea-pce-2027-09",
       "status": "scheduled"
     },
     {
@@ -210,7 +211,7 @@
       "title": "BEA GDP - GDP (Advance Estimate), 3rd Quarter 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-gdp-20271028-gdp-advance-estimate-3rd-quarter-2027",
+      "uid": "bea-gdp-2027-10",
       "status": "scheduled"
     },
     {
@@ -221,7 +222,7 @@
       "title": "BEA PCE - Personal Income and Outlays, September 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-pce-20271028-personal-income-and-outlays-september-2027",
+      "uid": "bea-pce-2027-10",
       "status": "scheduled"
     },
     {
@@ -232,7 +233,7 @@
       "title": "BEA GDP - GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-gdp-20271124-gdp-second-estimate-and-corporate-profits-3rd-quarter-2027",
+      "uid": "bea-gdp-2027-11",
       "status": "scheduled"
     },
     {
@@ -243,7 +244,7 @@
       "title": "BEA PCE - Personal Income and Outlays, October 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-pce-20271124-personal-income-and-outlays-october-2027",
+      "uid": "bea-pce-2027-11",
       "status": "scheduled"
     },
     {
@@ -254,7 +255,7 @@
       "title": "BEA GDP - GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-gdp-20271222-gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd-quarter-2027",
+      "uid": "bea-gdp-2027-12",
       "status": "scheduled"
     },
     {
@@ -265,7 +266,7 @@
       "title": "BEA PCE - Personal Income and Outlays, November 2027",
       "description": "Offizieller BEA-Veröffentlichungskalender",
       "url": "https://www.bea.gov/news/schedule/next-year",
-      "uid": "bea-pce-20271222-personal-income-and-outlays-november-2027",
+      "uid": "bea-pce-2027-12",
       "status": "scheduled"
     }
   ]
