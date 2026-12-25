@@ -363,7 +363,7 @@ jobs:
 
                   uid = (
                       f"ism-{category.lower()}-"
-                      f"{release_date.strftime('%Y%m%d')}"
+                      f"{ism_year}-{release_date.month:02d}"
                   )
 
                   ism_events.append({
