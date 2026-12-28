@@ -425,6 +425,200 @@ jobs:
           print("ISM-Termine abgerufen:", len(ism_events))
           print("ISM-Status:", ism_status)
 
+
+          
+          # --------------------------------------------------
+          # 4. NBS-China-Kalender abrufen und Jahresdatei pflegen
+          # --------------------------------------------------
+
+          NBS_URL = "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html"
+          nbs_events = []
+          nbs_status = "error"
+
+          class NBSParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.rows = []
+                  self.cells = []
+                  self.cell_text = []
+                  self.in_row = False
+                  self.in_cell = False
+
+              def handle_starttag(self, tag, attrs):
+                  if tag == "tr":
+                      self.cells = []
+                      self.in_row = True
+                  elif tag in ("td", "th") and self.in_row:
+                      self.cell_text = []
+                      self.in_cell = True
+
+              def handle_data(self, data):
+                  if self.in_cell:
+                      self.cell_text.append(data)
+
+              def handle_endtag(self, tag):
+                  if tag in ("td", "th") and self.in_cell:
+                      value = " ".join(self.cell_text)
+                      value = re.sub(r"\s+", " ", value).strip()
+                      self.cells.append(value)
+                      self.in_cell = False
+                  elif tag == "tr" and self.in_row:
+                      self.rows.append(self.cells)
+                      self.in_row = False
+
+          try:
+              nbs_html = fetch_url(NBS_URL)
+              parser = NBSParser()
+              parser.feed(nbs_html)
+
+              month_names = [
+                  "January", "February", "March", "April",
+                  "May", "June", "July", "August",
+                  "September", "October", "November", "December"
+              ]
+
+              categories = {
+                  "采购经理指数月度报告": ("CHINA_PMI", "China PMI", 65),
+                  "居民消费价格指数月度报告": ("CHINA_CPI", "China CPI", 65),
+                  "工业生产者价格指数月度报告": ("CHINA_PPI", "China PPI", 40),
+                  "国民经济运行情况": ("CHINA_GDP", "China Economic Activity", 60)
+              }
+
+              rows = parser.rows
+
+              for index, row in enumerate(rows):
+                  if len(row) < 14:
+                      continue
+
+                  title = row[1].strip()
+                  category_info = categories.get(title)
+
+                  if not category_info:
+                      continue
+
+                  if index + 1 >= len(rows):
+                      continue
+
+                  time_row = rows[index + 1]
+
+                  category, english_title, weight = category_info
+
+                  for month_index in range(12):
+                      cell_index = month_index + 2
+
+                      if cell_index >= len(row):
+                          continue
+
+                      date_cell = row[cell_index]
+                      time_cell = (
+                          time_row[cell_index]
+                          if cell_index < len(time_row)
+                          else ""
+                      )
+
+                      dates = re.findall(
+                          r"(\d{1,2})\s*/",
+                          date_cell
+                      )
+
+                      times = re.findall(
+                          r"(\d{1,2}):(\d{2})",
+                          time_cell
+                      )
+
+                      if not dates:
+                          continue
+
+                      if not times:
+                          times = [("10", "00")]
+
+                      for date_number in dates:
+                          day = int(date_number)
+
+                          try:
+                              release_date = datetime(
+                                  YEAR,
+                                  month_index + 1,
+                                  day
+                              )
+                          except ValueError:
+                              continue
+
+                          for hour, minute in times[:1]:
+                              release_time = (
+                                  f"{int(hour):02d}{int(minute):02d}00"
+                              )
+
+                              date_value = (
+                                  release_date.strftime("%Y%m%d")
+                                  + "T"
+                                  + release_time
+                              )
+
+                              uid = (
+                                  f"nbs-{category.lower()}-"
+                                  f"{release_date.strftime('%Y%m%d')}"
+                              )
+
+                              nbs_events.append({
+                                  "dateTime": date_value,
+                                  "timeZone": "Asia/Shanghai",
+                                  "allDay": False,
+                                  "category": category,
+                                  "title": english_title,
+                                  "description": (
+                                      f"Official NBS release calendar. "
+                                      f"Risk weight: {weight}"
+                                  ),
+                                  "url": NBS_URL,
+                                  "uid": uid,
+                                  "status": "scheduled",
+                                  "riskWeight": weight,
+                                  "region": "China"
+                              })
+
+              if nbs_events:
+                  nbs_status = "success"
+              else:
+                  nbs_status = "no_data"
+
+          except Exception as error:
+              print("NBS-Abruf fehlgeschlagen:", str(error))
+
+          nbs_filename = f"important-events-nbs-{YEAR}.json"
+          old_nbs = load_json(nbs_filename)
+          nbs_events_by_uid = {}
+
+          # Bereits gespeicherte Termine erhalten
+          for event in old_nbs.get("events", []):
+              uid = event.get("uid", "")
+              if uid:
+                  nbs_events_by_uid[uid] = event
+
+          # Neue Termine aktualisieren
+          for event in nbs_events:
+              nbs_events_by_uid[event["uid"]] = event
+
+          # Bei Abruffehler alte Termine nicht verlieren
+          if nbs_status == "error" and nbs_events_by_uid:
+              nbs_status = "stale"
+
+          nbs_result = {
+              "year": YEAR,
+              "source": "National Bureau of Statistics of China",
+              "sourceUrl": NBS_URL,
+              "sourceStatus": nbs_status,
+              "lastCheckedAt": datetime.now(timezone.utc).isoformat(),
+              "events": list(nbs_events_by_uid.values())
+          }
+
+          save_json(nbs_filename, nbs_result)
+
+          print("NBS-Jahr:", YEAR)
+          print("NBS-Termine abgerufen:", len(nbs_events))
+          print("NBS-Status:", nbs_status)
+
+          
           # --------------------------------------------------
           # 4. Alle Jahresdateien erst jetzt einlesen
           # --------------------------------------------------
@@ -515,10 +709,11 @@ jobs:
               "updatedAt": datetime.now(timezone.utc).isoformat(),
               "eventCount": len(events),
               "sourceStatus": {
-                  "BLS": "success",
-                  "BEA": bea_status,
-                  "ISM": ism_status,
-                  "FED": "manual"
+                "BLS": "success",
+                "BEA": bea_status,
+                "ISM": ism_status,
+                "FED": "manual",
+                "NBS": nbs_status
               },
           "events": events
           }
