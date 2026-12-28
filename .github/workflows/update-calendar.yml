@@ -521,18 +521,24 @@ jobs:
                           date_cell
                       )
 
-                      times = re.findall(
-                          r"(\d{1,2}):(\d{2})",
-                          time_cell
-                      )
-
                       if not dates:
                           continue
 
+                      if category in ("CHINA_PMI", "CHINA_CPI", "CHINA_PPI"):
+                          times = [("09", "30")]
+                      elif category == "CHINA_MACRO":
+                        times = [("10", "00")]
+                      else:
+                          times = re.findall(
+                              r"(\d{1,2}):(\d{2})",
+                              time_cell
+                          )
+
                       if not times:
-                          times = [("10", "00")]
+                          continue
 
                       for date_number in dates:
+
                           day = int(date_number)
 
                           try:
