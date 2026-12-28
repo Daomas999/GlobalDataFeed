@@ -481,7 +481,7 @@ jobs:
                   "采购经理指数月度报告": ("CHINA_PMI", "China PMI", 65),
                   "居民消费价格指数月度报告": ("CHINA_CPI", "China CPI", 65),
                   "工业生产者价格指数月度报告": ("CHINA_PPI", "China PPI", 40),
-                  "国民经济运行情况": ("CHINA_GDP", "China Economic Activity", 60)
+                  "国民经济运行情况": ("CHINA_MACRO", "China Economic Activity", 60)
               }
 
               rows = parser.rows
