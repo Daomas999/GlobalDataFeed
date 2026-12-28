@@ -2,13 +2,14 @@
   "status": "success",
   "source": "U.S. Bureau of Labor Statistics",
   "sourceUrl": "https://www.bls.gov/schedule/news_release/bls.ics",
-  "updatedAt": "2026-12-28T07:10:17.347195+00:00",
-  "eventCount": 105,
+  "updatedAt": "2026-12-28T11:34:03.102574+00:00",
+  "eventCount": 152,
   "sourceStatus": {
     "BLS": "success",
     "BEA": "success",
     "ISM": "blocked",
-    "FED": "manual"
+    "FED": "manual",
+    "NBS": "success"
   },
   "events": [
     {
@@ -65,6 +66,28 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270109T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China CPI",
+      "description": "CHINA_CPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_cpi-20270109",
+      "category": "CHINA_CPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270109T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PPI",
+      "description": "CHINA_PPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_ppi-20270109",
+      "category": "CHINA_PPI",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270113T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -84,6 +107,17 @@
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
       "uid": "bls-ppi-20270114",
       "category": "PPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270118T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China Economic Activity",
+      "description": "CHINA_GDP",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_gdp-20270118",
+      "category": "CHINA_GDP",
       "status": "scheduled"
     },
     {
@@ -117,6 +151,17 @@
       "url": "https://www.bea.gov/news/schedule/next-year",
       "uid": "bea-pce-2027-01",
       "category": "PCE",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270131T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PMI",
+      "description": "CHINA_PMI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_pmi-20270131",
+      "category": "CHINA_PMI",
       "status": "scheduled"
     },
     {
@@ -186,6 +231,28 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270216T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China CPI",
+      "description": "CHINA_CPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_cpi-20270216",
+      "category": "CHINA_CPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270216T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PPI",
+      "description": "CHINA_PPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_ppi-20270216",
+      "category": "CHINA_PPI",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270225T083000",
       "timeZone": "America/New_York",
       "allDay": false,
@@ -205,6 +272,17 @@
       "url": "https://www.bea.gov/news/schedule/next-year",
       "uid": "bea-pce-2027-02",
       "category": "PCE",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270301T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PMI",
+      "description": "CHINA_PMI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_pmi-20270301",
+      "category": "CHINA_PMI",
       "status": "scheduled"
     },
     {
@@ -252,6 +330,28 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270310T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China CPI",
+      "description": "CHINA_CPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_cpi-20270310",
+      "category": "CHINA_CPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270310T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PPI",
+      "description": "CHINA_PPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_ppi-20270310",
+      "category": "CHINA_PPI",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270310T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -274,6 +374,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270316T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China Economic Activity",
+      "description": "CHINA_GDP",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_gdp-20270316",
+      "category": "CHINA_GDP",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270317T140000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -293,6 +404,17 @@
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
       "uid": "bls-jolts-20270330",
       "category": "JOLTS",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270331T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PMI",
+      "description": "CHINA_PMI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_pmi-20270331",
+      "category": "CHINA_PMI",
       "status": "scheduled"
     },
     {
@@ -351,6 +473,28 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270409T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China CPI",
+      "description": "CHINA_CPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_cpi-20270409",
+      "category": "CHINA_CPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270409T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PPI",
+      "description": "CHINA_PPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_ppi-20270409",
+      "category": "CHINA_PPI",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270413T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -370,6 +514,17 @@
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
       "uid": "bls-ppi-20270414",
       "category": "PPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270416T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China Economic Activity",
+      "description": "CHINA_GDP",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_gdp-20270416",
+      "category": "CHINA_GDP",
       "status": "scheduled"
     },
     {
@@ -403,6 +558,17 @@
       "url": "https://www.bea.gov/news/schedule/next-year",
       "uid": "bea-pce-2027-04",
       "category": "PCE",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270430T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PMI",
+      "description": "CHINA_PMI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_pmi-20270430",
+      "category": "CHINA_PMI",
       "status": "scheduled"
     },
     {
@@ -450,6 +616,28 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270512T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China CPI",
+      "description": "CHINA_CPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_cpi-20270512",
+      "category": "CHINA_CPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270512T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PPI",
+      "description": "CHINA_PPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_ppi-20270512",
+      "category": "CHINA_PPI",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270512T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -472,6 +660,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270518T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China Economic Activity",
+      "description": "CHINA_GDP",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_gdp-20270518",
+      "category": "CHINA_GDP",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270527T083000",
       "timeZone": "America/New_York",
       "allDay": false,
@@ -491,6 +690,17 @@
       "url": "https://www.bea.gov/news/schedule/next-year",
       "uid": "bea-pce-2027-05",
       "category": "PCE",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270531T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PMI",
+      "description": "CHINA_PMI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_pmi-20270531",
+      "category": "CHINA_PMI",
       "status": "scheduled"
     },
     {
@@ -538,6 +748,28 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270609T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China CPI",
+      "description": "CHINA_CPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_cpi-20270609",
+      "category": "CHINA_CPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270609T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PPI",
+      "description": "CHINA_PPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_ppi-20270609",
+      "category": "CHINA_PPI",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270609T140000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -568,6 +800,17 @@
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
       "uid": "bls-ppi-20270611",
       "category": "PPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270615T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China Economic Activity",
+      "description": "CHINA_GDP",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_gdp-20270615",
+      "category": "CHINA_GDP",
       "status": "scheduled"
     },
     {
@@ -604,6 +847,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270630T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PMI",
+      "description": "CHINA_PMI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_pmi-20270630",
+      "category": "CHINA_PMI",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270701T100000",
       "timeZone": "America/New_York",
       "allDay": false,
@@ -637,6 +891,28 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270709T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China CPI",
+      "description": "CHINA_CPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_cpi-20270709",
+      "category": "CHINA_CPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270709T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PPI",
+      "description": "CHINA_PPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_ppi-20270709",
+      "category": "CHINA_PPI",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270714T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -645,6 +921,17 @@
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "uid": "bls-cpi-20270714",
       "category": "CPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270715T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China Economic Activity",
+      "description": "CHINA_GDP",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_gdp-20270715",
+      "category": "CHINA_GDP",
       "status": "scheduled"
     },
     {
@@ -692,6 +979,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270731T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PMI",
+      "description": "CHINA_PMI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_pmi-20270731",
+      "category": "CHINA_PMI",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270802T100000",
       "timeZone": "America/New_York",
       "allDay": false,
@@ -736,6 +1034,28 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270809T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China CPI",
+      "description": "CHINA_CPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_cpi-20270809",
+      "category": "CHINA_CPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270809T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PPI",
+      "description": "CHINA_PPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_ppi-20270809",
+      "category": "CHINA_PPI",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270810T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -758,6 +1078,17 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270816T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China Economic Activity",
+      "description": "CHINA_GDP",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_gdp-20270816",
+      "category": "CHINA_GDP",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270825T083000",
       "timeZone": "America/New_York",
       "allDay": false,
@@ -777,6 +1108,17 @@
       "url": "https://www.bea.gov/news/schedule/next-year",
       "uid": "bea-pce-2027-08",
       "category": "PCE",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270831T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PMI",
+      "description": "CHINA_PMI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_pmi-20270831",
+      "category": "CHINA_PMI",
       "status": "scheduled"
     },
     {
@@ -824,6 +1166,28 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270909T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China CPI",
+      "description": "CHINA_CPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_cpi-20270909",
+      "category": "CHINA_CPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270909T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PPI",
+      "description": "CHINA_PPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_ppi-20270909",
+      "category": "CHINA_PPI",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20270910T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -854,6 +1218,28 @@
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "uid": "fed-fomc-20270915",
       "category": "FOMC",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270916T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China Economic Activity",
+      "description": "CHINA_GDP",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_gdp-20270916",
+      "category": "CHINA_GDP",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20270930T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PMI",
+      "description": "CHINA_PMI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_pmi-20270930",
+      "category": "CHINA_PMI",
       "status": "scheduled"
     },
     {
@@ -923,6 +1309,28 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20271014T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China CPI",
+      "description": "CHINA_CPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_cpi-20271014",
+      "category": "CHINA_CPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271014T093000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PPI",
+      "description": "CHINA_PPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_ppi-20271014",
+      "category": "CHINA_PPI",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20271014T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -942,6 +1350,17 @@
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
       "uid": "bls-ppi-20271015",
       "category": "PPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271020T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China Economic Activity",
+      "description": "CHINA_GDP",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_gdp-20271020",
+      "category": "CHINA_GDP",
       "status": "scheduled"
     },
     {
@@ -975,6 +1394,17 @@
       "url": "https://www.bea.gov/news/schedule/next-year",
       "uid": "bea-pce-2027-10",
       "category": "PCE",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271031T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PMI",
+      "description": "CHINA_PMI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_pmi-20271031",
+      "category": "CHINA_PMI",
       "status": "scheduled"
     },
     {
@@ -1022,6 +1452,28 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20271110T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China CPI",
+      "description": "CHINA_CPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_cpi-20271110",
+      "category": "CHINA_CPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271110T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PPI",
+      "description": "CHINA_PPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_ppi-20271110",
+      "category": "CHINA_PPI",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20271110T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -1041,6 +1493,17 @@
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
       "uid": "bls-ppi-20271112",
       "category": "PPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271115T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China Economic Activity",
+      "description": "CHINA_GDP",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_gdp-20271115",
+      "category": "CHINA_GDP",
       "status": "scheduled"
     },
     {
@@ -1074,6 +1537,17 @@
       "url": "https://www.bea.gov/news/schedule/next-year",
       "uid": "bea-pce-2027-11",
       "category": "PCE",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271130T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PMI",
+      "description": "CHINA_PMI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_pmi-20271130",
+      "category": "CHINA_PMI",
       "status": "scheduled"
     },
     {
@@ -1121,6 +1595,28 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20271209T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China CPI",
+      "description": "CHINA_CPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_cpi-20271209",
+      "category": "CHINA_CPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271209T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PPI",
+      "description": "CHINA_PPI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_ppi-20271209",
+      "category": "CHINA_PPI",
+      "status": "scheduled"
+    },
+    {
       "dateTime": "20271210T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -1129,6 +1625,17 @@
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "uid": "bls-cpi-20271210",
       "category": "CPI",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271215T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China Economic Activity",
+      "description": "CHINA_GDP",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_gdp-20271215",
+      "category": "CHINA_GDP",
       "status": "scheduled"
     },
     {
@@ -1162,6 +1669,17 @@
       "url": "https://www.bea.gov/news/schedule/next-year",
       "uid": "bea-pce-2027-12",
       "category": "PCE",
+      "status": "scheduled"
+    },
+    {
+      "dateTime": "20271231T100000",
+      "timeZone": "Asia/Shanghai",
+      "allDay": false,
+      "title": "China PMI",
+      "description": "CHINA_PMI",
+      "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202612/t20261227_1966161.html",
+      "uid": "nbs-china_pmi-20271231",
+      "category": "CHINA_PMI",
       "status": "scheduled"
     }
   ]
