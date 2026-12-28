@@ -2,12 +2,12 @@
   "status": "success",
   "source": "U.S. Bureau of Labor Statistics",
   "sourceUrl": "https://www.bls.gov/schedule/news_release/bls.ics",
-  "updatedAt": "2026-12-28T11:48:01.008425+00:00",
+  "updatedAt": "2026-12-28T12:07:29.974941+00:00",
   "eventCount": 163,
   "sourceStatus": {
     "BLS": "success",
     "BEA": "success",
-    "ISM": "error",
+    "ISM": "blocked",
     "FED": "manual",
     "NBS": "success"
   },
@@ -1496,7 +1496,7 @@
       "status": "scheduled"
     },
     {
-      "dateTime": "20271031T100000",
+      "dateTime": "20271031T093000",
       "timeZone": "Asia/Shanghai",
       "allDay": false,
       "title": "China PMI",
@@ -1551,7 +1551,7 @@
       "status": "scheduled"
     },
     {
-      "dateTime": "20271110T100000",
+      "dateTime": "20271110T093000",
       "timeZone": "Asia/Shanghai",
       "allDay": false,
       "title": "China CPI",
@@ -1562,7 +1562,7 @@
       "status": "scheduled"
     },
     {
-      "dateTime": "20271110T100000",
+      "dateTime": "20271110T093000",
       "timeZone": "Asia/Shanghai",
       "allDay": false,
       "title": "China PPI",
@@ -1650,7 +1650,7 @@
       "status": "scheduled"
     },
     {
-      "dateTime": "20271130T100000",
+      "dateTime": "20271130T093000",
       "timeZone": "Asia/Shanghai",
       "allDay": false,
       "title": "China PMI",
@@ -1705,7 +1705,7 @@
       "status": "scheduled"
     },
     {
-      "dateTime": "20271209T100000",
+      "dateTime": "20271209T093000",
       "timeZone": "Asia/Shanghai",
       "allDay": false,
       "title": "China CPI",
@@ -1716,7 +1716,7 @@
       "status": "scheduled"
     },
     {
-      "dateTime": "20271209T100000",
+      "dateTime": "20271209T093000",
       "timeZone": "Asia/Shanghai",
       "allDay": false,
       "title": "China PPI",
@@ -1793,7 +1793,7 @@
       "status": "scheduled"
     },
     {
-      "dateTime": "20271231T100000",
+      "dateTime": "20271231T093000",
       "timeZone": "Asia/Shanghai",
       "allDay": false,
       "title": "China PMI",
