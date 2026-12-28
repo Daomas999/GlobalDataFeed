@@ -2,8 +2,8 @@
   "status": "success",
   "source": "U.S. Bureau of Labor Statistics",
   "sourceUrl": "https://www.bls.gov/schedule/news_release/bls.ics",
-  "updatedAt": "2026-12-28T12:49:14.681695+00:00",
-  "eventCount": 163,
+  "updatedAt": "2026-12-28T18:41:56.378070+00:00",
+  "eventCount": 305,
   "sourceStatus": {
     "BLS": "success",
     "BEA": "success",
@@ -19,7 +19,16 @@
       "title": "Metropolitan Area Employment and Unemployment (Monthly)",
       "description": "",
       "url": "",
-      "uid": "d63f7024-24bc-4b32-a2d4-e9e4f09ad49c"
+      "uid": "fe7d2709-601c-403f-94aa-a0fab0c87a87"
+    },
+    {
+      "dateTime": "20270105T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Job Openings and Labor Turnover Survey",
+      "description": "",
+      "url": "",
+      "uid": "fa55ae5a-b535-47f1-8178-36a66bdcb014"
     },
     {
       "dateTime": "20270105T100000",
@@ -58,6 +67,15 @@
       "dateTime": "20270108T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Employment Situation",
+      "description": "",
+      "url": "",
+      "uid": "d9041c47-f2f0-42df-9b72-6cfc5942bbea"
+    },
+    {
+      "dateTime": "20270108T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Employment Situation - US Arbeitsmarktbericht",
       "description": "NFP",
       "url": "https://www.bls.gov/schedule/news_release/empSit.htm",
@@ -91,6 +109,24 @@
       "dateTime": "20270113T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Consumer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "99a8ed55-91c1-4048-9bf3-138a2ed348dc"
+    },
+    {
+      "dateTime": "20270113T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Real Earnings",
+      "description": "",
+      "url": "",
+      "uid": "993515f9-1bdc-49a2-816a-b9a7a7001893"
+    },
+    {
+      "dateTime": "20270113T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Consumer Price Index - US Verbraucherpreise",
       "description": "CPI",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
@@ -102,12 +138,30 @@
       "dateTime": "20270114T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Producer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "cee602bd-75e7-45ea-b988-d04559537367"
+    },
+    {
+      "dateTime": "20270114T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Producer Price Index - US Erzeugerpreise",
       "description": "PPI",
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
       "uid": "bls-ppi-20270114",
       "category": "PPI",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270115T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "U.S. Import and Export Price Indexes",
+      "description": "",
+      "url": "",
+      "uid": "187cd247-81bc-42a4-a7cc-fd75089fc20e"
     },
     {
       "dateTime": "20270118T100000",
@@ -130,6 +184,42 @@
       "uid": "nbs-china_macro-20270118",
       "category": "CHINA_MACRO",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270120T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Usual Weekly Earnings of Wage and Salary Workers",
+      "description": "",
+      "url": "",
+      "uid": "1942d989-155e-4ee6-acde-b3cffdad836d"
+    },
+    {
+      "dateTime": "20270122T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Occupational Requirements in the United States  ",
+      "description": "",
+      "url": "",
+      "uid": "9f221d4e-162c-4c36-9083-de1906819d4d"
+    },
+    {
+      "dateTime": "20270126T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "State Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "6ef9c293-b341-4308-b48b-1327033bcefb"
+    },
+    {
+      "dateTime": "20270127T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Quarterly Data Series on Business Employment Dynamics",
+      "description": "",
+      "url": "",
+      "uid": "6bb7edad-ef65-4668-b84e-41075b949a1d"
     },
     {
       "dateTime": "20270127T140000",
@@ -165,6 +255,15 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270129T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Cost Index",
+      "description": "",
+      "url": "",
+      "uid": "15bfc1af-9c8c-4096-9622-7e73f65135a5"
+    },
+    {
       "dateTime": "20270131T093000",
       "timeZone": "Asia/Shanghai",
       "allDay": false,
@@ -190,12 +289,39 @@
       "dateTime": "20270202T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Job Openings and Labor Turnover Survey",
+      "description": "",
+      "url": "",
+      "uid": "400273b2-a32a-427f-a7e6-6796b2bd6a38"
+    },
+    {
+      "dateTime": "20270202T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Union Membership (Annual)",
+      "description": "",
+      "url": "",
+      "uid": "badc2090-59b7-4d89-9ec3-1e17a6dc0826"
+    },
+    {
+      "dateTime": "20270202T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "JOLTS - Job Openings and Labor Turnover Survey",
       "description": "JOLTS",
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
       "uid": "bls-jolts-20270202",
       "category": "JOLTS",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270203T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "750ec028-ef2e-4ca4-8baf-f4d232bde47d"
     },
     {
       "dateTime": "20270203T100000",
@@ -207,6 +333,24 @@
       "uid": "ism-ism_services-2027-02",
       "category": "ISM_SERVICES",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270204T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Productivity and Costs",
+      "description": "",
+      "url": "",
+      "uid": "34a7679a-31cb-4b0e-8e8b-bc9bf3786114"
+    },
+    {
+      "dateTime": "20270205T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Situation",
+      "description": "",
+      "url": "",
+      "uid": "a280875d-16f6-4c4c-8a7b-8e1206d70606"
     },
     {
       "dateTime": "20270205T083000",
@@ -223,12 +367,39 @@
       "dateTime": "20270211T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Consumer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "80494bd4-7b4f-448a-bd30-412f417f75a1"
+    },
+    {
+      "dateTime": "20270211T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Real Earnings",
+      "description": "",
+      "url": "",
+      "uid": "752bae89-da14-4f3d-a90e-90cc28f22985"
+    },
+    {
+      "dateTime": "20270211T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Consumer Price Index - US Verbraucherpreise",
       "description": "CPI",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "uid": "bls-cpi-20270211",
       "category": "CPI",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270212T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Producer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "a8476d9d-5a36-482c-9a90-859a96e49600"
     },
     {
       "dateTime": "20270212T083000",
@@ -262,6 +433,24 @@
       "uid": "nbs-china_ppi-20270216",
       "category": "CHINA_PPI",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270217T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "U.S. Import and Export Price Indexes",
+      "description": "",
+      "url": "",
+      "uid": "33d6fff5-bca2-4382-8bb8-757154350f45"
+    },
+    {
+      "dateTime": "20270219T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Major Work Stoppages (Annual)",
+      "description": "",
+      "url": "",
+      "uid": "4c97317a-9e0d-498d-92bf-401825243360"
     },
     {
       "dateTime": "20270225T083000",
@@ -309,6 +498,15 @@
     },
     {
       "dateTime": "20270303T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "County Employment and Wages",
+      "description": "",
+      "url": "",
+      "uid": "d9c69a6b-7fd3-4e79-9239-1978ee811394"
+    },
+    {
+      "dateTime": "20270303T100000",
       "timeZone": "America/New_York",
       "allDay": false,
       "title": "ISM Services PMI",
@@ -317,6 +515,24 @@
       "uid": "ism-ism_services-2027-03",
       "category": "ISM_SERVICES",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270304T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Productivity and Costs",
+      "description": "",
+      "url": "",
+      "uid": "1bd1859d-1ff5-45f3-a959-06b320481f09"
+    },
+    {
+      "dateTime": "20270305T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Situation",
+      "description": "",
+      "url": "",
+      "uid": "142b4e5c-c176-4769-bdf2-5b1e039ae828"
     },
     {
       "dateTime": "20270305T083000",
@@ -328,6 +544,24 @@
       "uid": "bls-nfp-20270305",
       "category": "NFP",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270309T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Job Openings and Labor Turnover Survey",
+      "description": "",
+      "url": "",
+      "uid": "d2511953-ad50-4ca4-9471-cfa8abdf2d31"
+    },
+    {
+      "dateTime": "20270309T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "People with a Disability: Labor Force Characteristics",
+      "description": "",
+      "url": "",
+      "uid": "3855850b-a804-4f33-b33f-51a54a3355e7"
     },
     {
       "dateTime": "20270309T100000",
@@ -366,12 +600,48 @@
       "dateTime": "20270310T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Real Earnings",
+      "description": "",
+      "url": "",
+      "uid": "4cf0fd8c-8461-4faa-ae26-8cbe6e4177bd"
+    },
+    {
+      "dateTime": "20270310T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Consumer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "f5264987-e371-4c38-8142-b71bbe6992fb"
+    },
+    {
+      "dateTime": "20270310T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Consumer Price Index - US Verbraucherpreise",
       "description": "CPI",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "uid": "bls-cpi-20270310",
       "category": "CPI",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270311T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employer Costs for Employee Compensation",
+      "description": "",
+      "url": "",
+      "uid": "0596fbc7-6063-47ac-acdf-e51ed0dbbe23"
+    },
+    {
+      "dateTime": "20270312T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Producer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "3b8056aa-65b9-4bc8-8a06-91c76a0ba7ea"
     },
     {
       "dateTime": "20270312T083000",
@@ -383,6 +653,15 @@
       "uid": "bls-ppi-20270312",
       "category": "PPI",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270315T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "State Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "bcfe9820-8454-4598-9010-07bcdb89ea4e"
     },
     {
       "dateTime": "20270316T100000",
@@ -407,6 +686,15 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270317T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "U.S. Import and Export Price Indexes",
+      "description": "",
+      "url": "",
+      "uid": "b6970d4c-7c7b-4fa1-b8fd-0b2dae827752"
+    },
+    {
       "dateTime": "20270317T140000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -416,6 +704,33 @@
       "uid": "fed-fomc-20270317",
       "category": "FOMC",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270319T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "cb1ededc-0115-4bb6-b04f-f80d95fce521"
+    },
+    {
+      "dateTime": "20270326T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "State Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "2cb22792-f52b-41a3-b641-8ef88fde7f3d"
+    },
+    {
+      "dateTime": "20270330T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Job Openings and Labor Turnover Survey",
+      "description": "",
+      "url": "",
+      "uid": "c47c4f50-8c49-405f-8d17-682f92d8ed67"
     },
     {
       "dateTime": "20270330T100000",
@@ -476,6 +791,15 @@
       "dateTime": "20270402T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Employment Situation",
+      "description": "",
+      "url": "",
+      "uid": "a7ed9b9f-93fe-497a-ae56-24ca29940eda"
+    },
+    {
+      "dateTime": "20270402T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Employment Situation - US Arbeitsmarktbericht",
       "description": "NFP",
       "url": "https://www.bls.gov/schedule/news_release/empSit.htm",
@@ -493,6 +817,33 @@
       "uid": "ism-ism_services-2027-04",
       "category": "ISM_SERVICES",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270406T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Situation of Veterans",
+      "description": "",
+      "url": "",
+      "uid": "1cd6cfcf-5e42-485a-82c7-ec1e91234018"
+    },
+    {
+      "dateTime": "20270407T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "170afd01-e518-4bea-97e0-e1f46f49fbc8"
+    },
+    {
+      "dateTime": "20270408T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Occupational Employment and Wages",
+      "description": "",
+      "url": "",
+      "uid": "250bcb96-f823-4d46-8786-ba62a1072082"
     },
     {
       "dateTime": "20270409T093000",
@@ -520,12 +871,39 @@
       "dateTime": "20270413T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Consumer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "1592d254-d449-417f-b194-4854abdff650"
+    },
+    {
+      "dateTime": "20270413T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Real Earnings",
+      "description": "",
+      "url": "",
+      "uid": "62c4fd05-20e1-45bb-8e5f-8b74af0c2a10"
+    },
+    {
+      "dateTime": "20270413T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Consumer Price Index - US Verbraucherpreise",
       "description": "CPI",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "uid": "bls-cpi-20270413",
       "category": "CPI",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270414T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Producer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "75fefc33-27d8-4ef6-8751-40056e88752f"
     },
     {
       "dateTime": "20270414T083000",
@@ -559,6 +937,69 @@
       "uid": "nbs-china_macro-20270416",
       "category": "CHINA_MACRO",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270416T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "U.S. Import and Export Price Indexes",
+      "description": "",
+      "url": "",
+      "uid": "0089e330-5c2b-4552-95b1-871e8be06e1d"
+    },
+    {
+      "dateTime": "20270420T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "State Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "a9f14f29-7f75-4562-8dda-568a136efb3e"
+    },
+    {
+      "dateTime": "20270420T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Usual Weekly Earnings of Wage and Salary Workers",
+      "description": "",
+      "url": "",
+      "uid": "e1432bfa-6542-4c41-8b09-b8ab216bc2a4"
+    },
+    {
+      "dateTime": "20270422T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "College Enrollment and Work Activity of High School Graduates",
+      "description": "",
+      "url": "",
+      "uid": "0cbd225f-c606-40b9-b998-ed762ed223be"
+    },
+    {
+      "dateTime": "20270427T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Characteristics of Families",
+      "description": "",
+      "url": "",
+      "uid": "746ba527-7136-4ccd-8115-f9ef5349db35"
+    },
+    {
+      "dateTime": "20270428T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "fbc3a215-280a-4fff-8303-dfe378df2db3"
+    },
+    {
+      "dateTime": "20270428T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Quarterly Data Series on Business Employment Dynamics",
+      "description": "",
+      "url": "",
+      "uid": "00514d6d-101e-4ec6-a423-5a1347188727"
     },
     {
       "dateTime": "20270428T140000",
@@ -605,6 +1046,15 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270430T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Cost Index",
+      "description": "",
+      "url": "",
+      "uid": "4294ce89-4cbd-42db-96bc-87091b75aa4e"
+    },
+    {
       "dateTime": "20270503T100000",
       "timeZone": "America/New_York",
       "allDay": false,
@@ -614,6 +1064,15 @@
       "uid": "ism-ism_manufacturing-2027-05",
       "category": "ISM_MANUFACTURING",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270504T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Job Openings and Labor Turnover Survey",
+      "description": "",
+      "url": "",
+      "uid": "e0dcd68b-e559-4028-82a4-ad6e4f15a075"
     },
     {
       "dateTime": "20270504T100000",
@@ -636,6 +1095,24 @@
       "uid": "ism-ism_services-2027-05",
       "category": "ISM_SERVICES",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270506T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Productivity and Costs",
+      "description": "",
+      "url": "",
+      "uid": "febb3f06-a67a-49ad-8e17-ae6e59756c06"
+    },
+    {
+      "dateTime": "20270507T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Situation",
+      "description": "",
+      "url": "",
+      "uid": "1d36db3e-5d6d-4712-870f-076cb0088511"
     },
     {
       "dateTime": "20270507T083000",
@@ -674,6 +1151,24 @@
       "dateTime": "20270512T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Consumer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "8ad017ea-a41d-4048-9c71-c2843222fb1d"
+    },
+    {
+      "dateTime": "20270512T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Real Earnings",
+      "description": "",
+      "url": "",
+      "uid": "19de81dc-465e-4388-bd26-55bc6f4c8808"
+    },
+    {
+      "dateTime": "20270512T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Consumer Price Index - US Verbraucherpreise",
       "description": "CPI",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
@@ -685,12 +1180,30 @@
       "dateTime": "20270513T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Producer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "c68cba5e-62be-42ef-8afd-00b1711f0e28"
+    },
+    {
+      "dateTime": "20270513T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Producer Price Index - US Erzeugerpreise",
       "description": "PPI",
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
       "uid": "bls-ppi-20270513",
       "category": "PPI",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270514T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "U.S. Import and Export Price Indexes",
+      "description": "",
+      "url": "",
+      "uid": "d1b79e4c-278d-42ec-a1ce-3c1a4c6d9fdd"
     },
     {
       "dateTime": "20270518T100000",
@@ -715,6 +1228,24 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270519T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Labor Force Characteristics of Foreign-born Workers",
+      "description": "",
+      "url": "",
+      "uid": "2aa3f807-fa36-46b3-a18f-c85da7ce4e78"
+    },
+    {
+      "dateTime": "20270521T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "State Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "f545e0a2-f69c-4805-bd95-ccb0b0bf3c5b"
+    },
+    {
       "dateTime": "20270527T083000",
       "timeZone": "America/New_York",
       "allDay": false,
@@ -735,6 +1266,15 @@
       "uid": "bea-pce-2027-05",
       "category": "PCE",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270527T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "County Employment and Wages",
+      "description": "",
+      "url": "",
+      "uid": "a4b5dc53-da0d-442a-a11b-355f6a6ef079"
     },
     {
       "dateTime": "20270531T093000",
@@ -762,12 +1302,39 @@
       "dateTime": "20270602T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "b95f6891-bbf6-4144-9aef-501957a808fc"
+    },
+    {
+      "dateTime": "20270602T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Job Openings and Labor Turnover Survey",
+      "description": "",
+      "url": "",
+      "uid": "4d8448c3-789c-449b-999a-6c1462f5aea1"
+    },
+    {
+      "dateTime": "20270602T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "JOLTS - Job Openings and Labor Turnover Survey",
       "description": "JOLTS",
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
       "uid": "bls-jolts-20270602",
       "category": "JOLTS",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270603T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Productivity and Costs",
+      "description": "",
+      "url": "",
+      "uid": "5687b08c-d3cf-45f2-8804-e183680dca71"
     },
     {
       "dateTime": "20270603T100000",
@@ -779,6 +1346,15 @@
       "uid": "ism-ism_services-2027-06",
       "category": "ISM_SERVICES",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270604T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Situation",
+      "description": "",
+      "url": "",
+      "uid": "74b36534-076f-4cc6-b3df-b3bde149779c"
     },
     {
       "dateTime": "20270604T083000",
@@ -814,6 +1390,15 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270609T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employer Costs for Employee Compensation",
+      "description": "",
+      "url": "",
+      "uid": "f924213c-4849-4431-9ba8-3d3fe48b08b5"
+    },
+    {
       "dateTime": "20270609T140000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -828,12 +1413,39 @@
       "dateTime": "20270610T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Real Earnings",
+      "description": "",
+      "url": "",
+      "uid": "769755f9-db31-43ad-a991-811d4c34951d"
+    },
+    {
+      "dateTime": "20270610T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Consumer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "982dfc62-0b8a-4871-96e1-23c5d63f6390"
+    },
+    {
+      "dateTime": "20270610T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Consumer Price Index - US Verbraucherpreise",
       "description": "CPI",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "uid": "bls-cpi-20270610",
       "category": "CPI",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270611T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Producer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "821d8a07-0db9-4f22-8c7b-6bee9dda8fb4"
     },
     {
       "dateTime": "20270611T083000",
@@ -869,6 +1481,33 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270616T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "U.S. Import and Export Price Indexes",
+      "description": "",
+      "url": "",
+      "uid": "1d0a1986-1d60-40ce-8fff-8778d8f6021b"
+    },
+    {
+      "dateTime": "20270622T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "State Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "7c2df159-289b-4227-81da-d7105d83e07f"
+    },
+    {
+      "dateTime": "20270624T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "American Time Use Survey",
+      "description": "",
+      "url": "",
+      "uid": "70e3f9ee-502c-473d-8df2-d165be1828c2"
+    },
+    {
       "dateTime": "20270625T083000",
       "timeZone": "America/New_York",
       "allDay": false,
@@ -894,6 +1533,15 @@
       "dateTime": "20270629T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Job Openings and Labor Turnover Survey",
+      "description": "",
+      "url": "",
+      "uid": "a99efe3c-7903-45e9-90af-0935ceb6d4e0"
+    },
+    {
+      "dateTime": "20270629T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "JOLTS - Job Openings and Labor Turnover Survey",
       "description": "JOLTS",
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
@@ -913,6 +1561,15 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270630T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "fc601ce1-df76-4909-8571-370c12c32999"
+    },
+    {
       "dateTime": "20270701T100000",
       "timeZone": "America/New_York",
       "allDay": false,
@@ -922,6 +1579,15 @@
       "uid": "ism-ism_manufacturing-2027-07",
       "category": "ISM_MANUFACTURING",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270702T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Situation",
+      "description": "",
+      "url": "",
+      "uid": "51048ebd-15be-43d2-82fc-04b898110f79"
     },
     {
       "dateTime": "20270702T083000",
@@ -971,6 +1637,24 @@
       "dateTime": "20270714T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Consumer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "7fd0f2f4-2198-46b0-b330-e05f6b19b3c8"
+    },
+    {
+      "dateTime": "20270714T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Real Earnings",
+      "description": "",
+      "url": "",
+      "uid": "5b4a7742-fcbf-401c-94fb-affc4d941416"
+    },
+    {
+      "dateTime": "20270714T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Consumer Price Index - US Verbraucherpreise",
       "description": "CPI",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
@@ -1004,12 +1688,66 @@
       "dateTime": "20270715T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Producer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "e8def707-1841-4c8e-8d20-089cec8806ba"
+    },
+    {
+      "dateTime": "20270715T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Producer Price Index - US Erzeugerpreise",
       "description": "PPI",
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
       "uid": "bls-ppi-20270715",
       "category": "PPI",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270716T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "U.S. Import and Export Price Indexes",
+      "description": "",
+      "url": "",
+      "uid": "f433d853-1f50-49f5-8c07-50785e2ee46f"
+    },
+    {
+      "dateTime": "20270720T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "State Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "a36d761a-13b6-457a-8898-78291ad83bfe"
+    },
+    {
+      "dateTime": "20270721T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Usual Weekly Earnings of Wage and Salary Workers",
+      "description": "",
+      "url": "",
+      "uid": "fd57be51-dd09-48f9-bf12-4d95fa556577"
+    },
+    {
+      "dateTime": "20270728T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Quarterly Data Series on Business Employment Dynamics",
+      "description": "",
+      "url": "",
+      "uid": "af08d8ec-5474-4240-82a2-8f43ff21bd7e"
+    },
+    {
+      "dateTime": "20270728T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "f87ef7fd-303f-447b-b7e9-c7c32b1bc6bb"
     },
     {
       "dateTime": "20270728T140000",
@@ -1045,6 +1783,15 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270730T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Cost Index",
+      "description": "",
+      "url": "",
+      "uid": "4710f9b6-a546-4ef9-b423-9c4e56d5a5e8"
+    },
+    {
       "dateTime": "20270731T093000",
       "timeZone": "Asia/Shanghai",
       "allDay": false,
@@ -1070,6 +1817,15 @@
       "dateTime": "20270803T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Job Openings and Labor Turnover Survey",
+      "description": "",
+      "url": "",
+      "uid": "cafd95b3-7dcb-4c73-93eb-9408ca87aaca"
+    },
+    {
+      "dateTime": "20270803T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "JOLTS - Job Openings and Labor Turnover Survey",
       "description": "JOLTS",
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
@@ -1087,6 +1843,24 @@
       "uid": "ism-ism_services-2027-08",
       "category": "ISM_SERVICES",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270805T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Productivity and Costs",
+      "description": "",
+      "url": "",
+      "uid": "4355c9fd-693a-462f-ba3d-56abba2590cd"
+    },
+    {
+      "dateTime": "20270806T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Situation",
+      "description": "",
+      "url": "",
+      "uid": "295b5570-4ec4-4418-a8c7-ce8b35ffa743"
     },
     {
       "dateTime": "20270806T083000",
@@ -1125,6 +1899,15 @@
       "dateTime": "20270810T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Producer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "879d9293-d922-41af-99dc-dcdcb561fc99"
+    },
+    {
+      "dateTime": "20270810T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Producer Price Index - US Erzeugerpreise",
       "description": "PPI",
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
@@ -1136,12 +1919,39 @@
       "dateTime": "20270811T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Real Earnings",
+      "description": "",
+      "url": "",
+      "uid": "cf5d5628-8f85-45a5-9d22-fbc00f5c34ef"
+    },
+    {
+      "dateTime": "20270811T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Consumer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "0408efed-493a-4ddb-a106-b14e71cef465"
+    },
+    {
+      "dateTime": "20270811T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Consumer Price Index - US Verbraucherpreise",
       "description": "CPI",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "uid": "bls-cpi-20270811",
       "category": "CPI",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270813T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "U.S. Import and Export Price Indexes",
+      "description": "",
+      "url": "",
+      "uid": "40a49a8d-2dd8-4fed-9d17-bf8c02db61c2"
     },
     {
       "dateTime": "20270816T100000",
@@ -1166,6 +1976,24 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270819T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Summer Youth Labor Force",
+      "description": "",
+      "url": "",
+      "uid": "495205c0-3e3b-4409-90cf-67ce0dadc454"
+    },
+    {
+      "dateTime": "20270820T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "State Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "aa6b6ae8-0153-4f24-90c5-f8d89681eca4"
+    },
+    {
       "dateTime": "20270825T083000",
       "timeZone": "America/New_York",
       "allDay": false,
@@ -1188,6 +2016,33 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270826T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "County Employment and Wages",
+      "description": "",
+      "url": "",
+      "uid": "7e67d977-5892-480f-88f9-2f9e1c3237b4"
+    },
+    {
+      "dateTime": "20270826T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Current Employment Statistics Preliminary Benchmark (State and Area)",
+      "description": "",
+      "url": "",
+      "uid": "a85fe28d-9741-42d0-883a-72226a3014da"
+    },
+    {
+      "dateTime": "20270826T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Current Employment Statistics Preliminary Benchmark (National)",
+      "description": "",
+      "url": "",
+      "uid": "084deb8f-0dbc-4ee8-9ee4-f81667d26420"
+    },
+    {
       "dateTime": "20270831T093000",
       "timeZone": "Asia/Shanghai",
       "allDay": false,
@@ -1202,12 +2057,30 @@
       "dateTime": "20270831T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Job Openings and Labor Turnover Survey",
+      "description": "",
+      "url": "",
+      "uid": "b824da00-e46f-484c-b853-fbd30c8ee6c9"
+    },
+    {
+      "dateTime": "20270831T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "JOLTS - Job Openings and Labor Turnover Survey",
       "description": "JOLTS",
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
       "uid": "bls-jolts-20270831",
       "category": "JOLTS",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270901T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "995872df-5b33-4dec-ab3c-f694424874a0"
     },
     {
       "dateTime": "20270901T100000",
@@ -1219,6 +2092,24 @@
       "uid": "ism-ism_manufacturing-2027-09",
       "category": "ISM_MANUFACTURING",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270902T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Productivity and Costs",
+      "description": "",
+      "url": "",
+      "uid": "b4373341-ddea-424b-8d72-516ae87dbea8"
+    },
+    {
+      "dateTime": "20270903T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Situation",
+      "description": "",
+      "url": "",
+      "uid": "d5d9857f-709b-4c3f-ad7e-dcd4a69110d8"
     },
     {
       "dateTime": "20270903T083000",
@@ -1265,6 +2156,24 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20270909T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employer Costs for Employee Compensation",
+      "description": "",
+      "url": "",
+      "uid": "7f4e9fde-ca40-46ba-8196-74256d875776"
+    },
+    {
+      "dateTime": "20270910T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Producer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "9ef703f8-df1b-48c2-bdad-23da9c171777"
+    },
+    {
       "dateTime": "20270910T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -1274,6 +2183,24 @@
       "uid": "bls-ppi-20270910",
       "category": "PPI",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270914T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Consumer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "1c92a7ca-d519-45fc-b756-e25670af8e0f"
+    },
+    {
+      "dateTime": "20270914T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Real Earnings",
+      "description": "",
+      "url": "",
+      "uid": "76945e44-4eb6-4867-b382-c0586708eda9"
     },
     {
       "dateTime": "20270914T083000",
@@ -1318,6 +2245,51 @@
       "uid": "nbs-china_macro-20270916",
       "category": "CHINA_MACRO",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20270917T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "U.S. Import and Export Price Indexes",
+      "description": "",
+      "url": "",
+      "uid": "b713097a-1520-4e9f-bc83-7529c01345b2"
+    },
+    {
+      "dateTime": "20270921T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "State Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "6046c540-bfd2-4e70-88bf-9215cde2b14d"
+    },
+    {
+      "dateTime": "20270923T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Unpaid Eldercare in the United States ",
+      "description": "",
+      "url": "",
+      "uid": "c3238bb1-7cc9-4a12-a985-79055b9adaa6"
+    },
+    {
+      "dateTime": "20270924T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employee Benefits in the United States",
+      "description": "",
+      "url": "",
+      "uid": "6c88ac73-ea44-42a7-aeb2-c11fbe799434"
+    },
+    {
+      "dateTime": "20270929T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "a97ee1eb-87b9-4267-bb86-649447215a53"
     },
     {
       "dateTime": "20270930T093000",
@@ -1367,6 +2339,15 @@
       "dateTime": "20271005T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Job Openings and Labor Turnover Survey",
+      "description": "",
+      "url": "",
+      "uid": "1325235f-d874-43e9-8979-7ed69728595e"
+    },
+    {
+      "dateTime": "20271005T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "JOLTS - Job Openings and Labor Turnover Survey",
       "description": "JOLTS",
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
@@ -1384,6 +2365,15 @@
       "uid": "ism-ism_services-2027-10",
       "category": "ISM_SERVICES",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20271008T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Situation",
+      "description": "",
+      "url": "",
+      "uid": "b81297d5-8fea-46ed-a6e0-b8e1192727bb"
     },
     {
       "dateTime": "20271008T083000",
@@ -1422,6 +2412,24 @@
       "dateTime": "20271014T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Consumer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "c6e46127-3387-4ce1-b43c-4c9b8699ea83"
+    },
+    {
+      "dateTime": "20271014T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Real Earnings",
+      "description": "",
+      "url": "",
+      "uid": "0267dac8-715e-4e89-872a-2a304a5432da"
+    },
+    {
+      "dateTime": "20271014T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Consumer Price Index - US Verbraucherpreise",
       "description": "CPI",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
@@ -1433,12 +2441,30 @@
       "dateTime": "20271015T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Producer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "0544379a-475a-40d3-a03a-56368d26913d"
+    },
+    {
+      "dateTime": "20271015T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Producer Price Index - US Erzeugerpreise",
       "description": "PPI",
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
       "uid": "bls-ppi-20271015",
       "category": "PPI",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20271019T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "U.S. Import and Export Price Indexes",
+      "description": "",
+      "url": "",
+      "uid": "34c678b0-3743-4ec6-bdeb-97447b172b7d"
     },
     {
       "dateTime": "20271020T100000",
@@ -1463,6 +2489,24 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20271020T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Usual Weekly Earnings of Wage and Salary Workers",
+      "description": "",
+      "url": "",
+      "uid": "1e956738-d509-4a34-bef3-a6b6b0b346f3"
+    },
+    {
+      "dateTime": "20271022T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "State Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "4de206b0-0085-4301-bde0-cec85f83f3ba"
+    },
+    {
       "dateTime": "20271026",
       "timeZone": "US-Eastern",
       "allDay": true,
@@ -1472,6 +2516,15 @@
       "uid": "fed-strategy-20271026",
       "category": "FED_STRATEGY",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20271027T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Quarterly Data Series on Business Employment Dynamics",
+      "description": "",
+      "url": "",
+      "uid": "c93aef92-cab1-4df1-8d27-c9e7fcf64298"
     },
     {
       "dateTime": "20271028T083000",
@@ -1494,6 +2547,15 @@
       "uid": "bea-pce-2027-10",
       "category": "PCE",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20271029T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Cost Index",
+      "description": "",
+      "url": "",
+      "uid": "7452817c-a455-49d4-a4d2-8794d05707ff"
     },
     {
       "dateTime": "20271031T093000",
@@ -1521,12 +2583,30 @@
       "dateTime": "20271102T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Job Openings and Labor Turnover Survey",
+      "description": "",
+      "url": "",
+      "uid": "e2b94496-7dcf-446f-bbdb-1b6b87b6cb4a"
+    },
+    {
+      "dateTime": "20271102T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "JOLTS - Job Openings and Labor Turnover Survey",
       "description": "JOLTS",
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
       "uid": "bls-jolts-20271102",
       "category": "JOLTS",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20271103T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "2284bdee-aa73-43df-b0c3-5738df8a5695"
     },
     {
       "dateTime": "20271103T100000",
@@ -1540,6 +2620,24 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20271104T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Productivity and Costs",
+      "description": "",
+      "url": "",
+      "uid": "9eab5a9f-5837-4c30-8186-4a62b5a324ca"
+    },
+    {
+      "dateTime": "20271105T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Situation",
+      "description": "",
+      "url": "",
+      "uid": "ab29ab41-3f8d-4109-9a9f-285d10ce15a4"
+    },
+    {
       "dateTime": "20271105T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -1549,6 +2647,15 @@
       "uid": "bls-nfp-20271105",
       "category": "NFP",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20271109T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employer-Reported Workplace Injuries and Illnesses (Annual)",
+      "description": "",
+      "url": "",
+      "uid": "7d9ffe53-9978-4f01-a0cf-51f8453850a0"
     },
     {
       "dateTime": "20271110T093000",
@@ -1576,12 +2683,39 @@
       "dateTime": "20271110T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Real Earnings",
+      "description": "",
+      "url": "",
+      "uid": "19aad090-5ea5-4423-943d-47b5d2435d29"
+    },
+    {
+      "dateTime": "20271110T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Consumer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "23ebca53-0674-4606-a276-5d6c24534249"
+    },
+    {
+      "dateTime": "20271110T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Consumer Price Index - US Verbraucherpreise",
       "description": "CPI",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "uid": "bls-cpi-20271110",
       "category": "CPI",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20271112T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Producer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "abb5bde5-6c25-4671-a76b-c2c4a02bdbe5"
     },
     {
       "dateTime": "20271112T083000",
@@ -1617,6 +2751,15 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20271116T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "U.S. Import and Export Price Indexes",
+      "description": "",
+      "url": "",
+      "uid": "2cdbf996-16b9-4213-80c7-07dbf59a5840"
+    },
+    {
       "dateTime": "20271117T140000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -1626,6 +2769,24 @@
       "uid": "fed-fomc-20271117",
       "category": "FOMC",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20271119T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Occupational Requirements in the United States  ",
+      "description": "",
+      "url": "",
+      "uid": "38b2ae6a-4608-4c09-be58-c18fe57e2c2a"
+    },
+    {
+      "dateTime": "20271119T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "State Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "d11136c7-3901-46d4-b96d-7516450590a0"
     },
     {
       "dateTime": "20271124T083000",
@@ -1664,6 +2825,24 @@
       "dateTime": "20271201T100000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "6b44ff21-4051-4ada-b559-1dfe17595104"
+    },
+    {
+      "dateTime": "20271201T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Job Openings and Labor Turnover Survey",
+      "description": "",
+      "url": "",
+      "uid": "a3375f5f-6ad7-4738-9478-00eda62dd781"
+    },
+    {
+      "dateTime": "20271201T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "JOLTS - Job Openings and Labor Turnover Survey",
       "description": "JOLTS",
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm",
@@ -1681,6 +2860,15 @@
       "uid": "ism-ism_manufacturing-2027-12",
       "category": "ISM_MANUFACTURING",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20271203T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employment Situation",
+      "description": "",
+      "url": "",
+      "uid": "6103d8a4-b428-461e-8201-ec731309b090"
     },
     {
       "dateTime": "20271203T083000",
@@ -1705,6 +2893,24 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20271207T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Productivity and Costs",
+      "description": "",
+      "url": "",
+      "uid": "d1b653f8-1752-4bb0-a27c-8ed8857f84f2"
+    },
+    {
+      "dateTime": "20271208T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "County Employment and Wages",
+      "description": "",
+      "url": "",
+      "uid": "2e99265d-2869-47e3-9011-fd3b50cf5264"
+    },
+    {
       "dateTime": "20271209T093000",
       "timeZone": "Asia/Shanghai",
       "allDay": false,
@@ -1727,6 +2933,33 @@
       "status": "scheduled"
     },
     {
+      "dateTime": "20271209T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Employer Costs for Employee Compensation",
+      "description": "",
+      "url": "",
+      "uid": "12499ce3-f653-48eb-a01c-7cc1be8658f3"
+    },
+    {
+      "dateTime": "20271210T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Real Earnings",
+      "description": "",
+      "url": "",
+      "uid": "4556c65c-6c07-4c59-b267-5ee1ac7344a9"
+    },
+    {
+      "dateTime": "20271210T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Consumer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "a81e6a73-d2fa-4df8-ae23-cdc920638c23"
+    },
+    {
       "dateTime": "20271210T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
@@ -1736,6 +2969,15 @@
       "uid": "bls-cpi-20271210",
       "category": "CPI",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20271214T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Census of Fatal Occupational Injuries",
+      "description": "",
+      "url": "",
+      "uid": "63369cf8-cb72-4d60-a1a5-43ec20b415f9"
     },
     {
       "dateTime": "20271215T100000",
@@ -1763,12 +3005,48 @@
       "dateTime": "20271215T083000",
       "timeZone": "US-Eastern",
       "allDay": false,
+      "title": "Producer Price Index",
+      "description": "",
+      "url": "",
+      "uid": "bc961c0a-34f0-421c-b18d-49b64efc9e33"
+    },
+    {
+      "dateTime": "20271215T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
       "title": "Producer Price Index - US Erzeugerpreise",
       "description": "PPI",
       "url": "https://www.bls.gov/schedule/news_release/ppi.htm",
       "uid": "bls-ppi-20271215",
       "category": "PPI",
       "status": "scheduled"
+    },
+    {
+      "dateTime": "20271216T083000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "U.S. Import and Export Price Indexes",
+      "description": "",
+      "url": "",
+      "uid": "4d42f5af-1469-4584-831a-bfcd20954b0a"
+    },
+    {
+      "dateTime": "20271217T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "Work Experience of the Population (Annual)",
+      "description": "",
+      "url": "",
+      "uid": "4c1ae106-7e12-4154-8342-741e80e16827"
+    },
+    {
+      "dateTime": "20271217T100000",
+      "timeZone": "US-Eastern",
+      "allDay": false,
+      "title": "State Employment and Unemployment (Monthly)",
+      "description": "",
+      "url": "",
+      "uid": "8b4ca9d9-9347-4f7d-98c1-1583c8c998fe"
     },
     {
       "dateTime": "20271222T083000",
