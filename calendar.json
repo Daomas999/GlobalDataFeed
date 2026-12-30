@@ -2,14 +2,14 @@
   "status": "success",
   "source": "U.S. Bureau of Labor Statistics",
   "sourceUrl": "https://www.bls.gov/schedule/news_release/bls.ics",
-  "updatedAt": "2026-12-29T18:42:59.620389+00:00",
+  "updatedAt": "2026-12-30T00:43:40.749177+00:00",
   "eventCount": 305,
   "sourceStatus": {
     "BLS": "success",
     "BEA": "success",
     "ISM": "blocked",
     "FED": "manual",
-    "NBS": "success"
+    "NBS": "stale"
   },
   "events": [
     {
