@@ -2,8 +2,8 @@
   "status": "success",
   "source": "U.S. Bureau of Labor Statistics",
   "sourceUrl": "https://www.bls.gov/schedule/news_release/bls.ics",
-  "updatedAt": "2026-12-30T12:45:26.045402+00:00",
-  "eventCount": 305,
+  "updatedAt": "2026-12-30T18:41:26.845730+00:00",
+  "eventCount": 304,
   "sourceStatus": {
     "BLS": "success",
     "BEA": "success",
@@ -12,15 +12,6 @@
     "NBS": "success"
   },
   "events": [
-    {
-      "dateTime": "20261230T100000",
-      "timeZone": "US-Eastern",
-      "allDay": false,
-      "title": "Metropolitan Area Employment and Unemployment (Monthly)",
-      "description": "",
-      "url": "",
-      "uid": "fe7d2709-601c-403f-94aa-a0fab0c87a87"
-    },
     {
       "dateTime": "20270105T100000",
       "timeZone": "US-Eastern",
